@@ -15,7 +15,7 @@
       "entry_price": 0.1405,
       "stop_loss_price": 0.132,
       "upper_target_price": 0,
-      "current_price": 0.1389,
+      "current_price": 0.1374,
       "breakeven_price": 0.1616,
       "highest_price_seen": 0.1524,
       "trailing_stop_active": false,
@@ -27,5 +27,5 @@
     }
   ],
   "fuente_precio": "Binance Vision",
-  "ultimo_latido_utc": "2026-12-03T19:06:21Z"
+  "ultimo_latido_utc": "2026-12-03T19:56:23Z"
 }
