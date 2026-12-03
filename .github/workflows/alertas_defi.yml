@@ -25,7 +25,7 @@ jobs:
     - name: Descargar Codigo
       uses: actions/checkout@v4
       with:
-        fetch-depth: 10
+        fetch-depth: 0
         token: ${{ secrets.GITHUB_TOKEN }}
 
     - name: Instalar Dependencias (1 vez por bloque 45m)
@@ -60,19 +60,23 @@ jobs:
             exit 1
           fi
 
-          git add -f Defi_estado_alertas.json "Negocios Crypto/Defi_estado_alertas.json" 2>/dev/null || true
+          for f in Defi_estado_alertas.json "Negocios Crypto/Defi_estado_alertas.json"; do
+            if [ -f "$f" ]; then
+              git add -f "$f"
+            fi
+          done
           if ! git diff --staged --quiet; then
             git commit -m "update: sincronizar estado de alertas defi [skip ci]" || true
-            git fetch origin "$BRANCH_NAME" --depth=20 || true
-            git pull --rebase --autostash origin "$BRANCH_NAME" || true
+            git fetch origin "$BRANCH_NAME" || true
+            git pull --rebase --autostash origin "$BRANCH_NAME" || { git rebase --abort 2>/dev/null || true; }
             for intento in 1 2 3; do
               if git push origin "HEAD:$BRANCH_NAME"; then
                 echo "✅ Estado de alertas DeFi sincronizado ($BRANCH_NAME)."
                 break
               else
                 echo "⚠️ Reintento $intento/3: sincronizando rama $BRANCH_NAME..."
-                git fetch origin "$BRANCH_NAME" --depth=20 || true
-                git pull --rebase --autostash origin "$BRANCH_NAME" || true
+                git fetch origin "$BRANCH_NAME" || true
+                git pull --rebase --autostash origin "$BRANCH_NAME" || { git rebase --abort 2>/dev/null || true; }
                 sleep 2
               fi
             done
