@@ -1,0 +1,85 @@
+name: Monitoreo Alertas Crypto
+
+on:
+  schedule:
+    # Se ejecuta automaticamente cada 5 minutos (:00, :05, :10...)
+    - cron: '*/5 * * * *'
+  workflow_dispatch: # Permite ejecutar el bot manualmente desde GitHub Web
+
+concurrency:
+  group: botcda-alertas-crypto
+  cancel-in-progress: false
+
+jobs:
+  check-prices:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+
+    steps:
+    - name: Descargar Codigo
+      uses: actions/checkout@v4
+      with:
+        fetch-depth: 0
+        token: ${{ secrets.GITHUB_TOKEN }}
+
+    - name: Instalar Dependencias
+      run: |
+        python3 -m pip install --upgrade pip --break-system-packages 2>/dev/null || python3 -m pip install --upgrade pip
+        python3 -m pip install yfinance requests openpyxl --break-system-packages 2>/dev/null || python3 -m pip install yfinance requests openpyxl
+
+    - name: Ejecutar Bot de Alertas Cripto (Los 5 Pilares Maestros)
+      env:
+        TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        BINANCE_API_KEY: ${{ secrets.BINANCE_API_KEY }}
+        BINANCE_API_SECRET: ${{ secrets.BINANCE_API_SECRET }}
+      run: |
+        if [ -f "Crypto_bot_alerta.py" ]; then
+          python3 -c "from Crypto_bot_alerta import ejecutar_ciclo_alertas_github; ejecutar_ciclo_alertas_github()"
+        elif [ -d "Negocios Crypto" ] && [ -f "Negocios Crypto/Crypto_bot_alerta.py" ]; then
+          cd "Negocios Crypto"
+          python3 -c "from Crypto_bot_alerta import ejecutar_ciclo_alertas_github; ejecutar_ciclo_alertas_github()"
+        else
+          echo "Error: No se encontro Crypto_bot_alerta.py"
+          exit 1
+        fi
+
+    - name: Guardar Estado de Alertas (Persistencia Anti-Spam)
+      if: always()
+      run: |
+        git config --global user.name 'github-actions[bot]'
+        git config --global user.email 'github-actions[bot]@users.noreply.github.com'
+        git remote set-url origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+        
+        # Agregar archivos JSON de estado y portafolio en raiz y subdirectorio
+        git add -f Crypto_estado_alertas.json mis_compras_crypto.json "Negocios Crypto/Crypto_estado_alertas.json" "Negocios Crypto/mis_compras_crypto.json" 2>/dev/null || true
+        
+        # Si hay cambios en el estado, confirmar y subir a la rama correspondiente
+        if ! git diff --staged --quiet; then
+          echo "Detectados cambios en el estado de alertas cripto. Guardando y subiendo a GitHub..."
+          git commit -m "update: sincronizar estado de alertas cripto [skip ci]"
+          BRANCH_NAME="${{ github.ref_name }}"
+          if [ -z "$BRANCH_NAME" ]; then
+            BRANCH_NAME="main"
+          fi
+          git pull --rebase --autostash origin "$BRANCH_NAME" || true
+          PUSH_OK=false
+          for intento in 1 2 3; do
+            if git push origin "HEAD:$BRANCH_NAME"; then
+              echo "✅ Estado de alertas cripto guardado y sincronizado exitosamente en GitHub ($BRANCH_NAME)."
+              PUSH_OK=true
+              break
+            else
+              echo "⚠️ Reintento $intento/3: sincronizando rama $BRANCH_NAME antes de push..."
+              git pull --rebase --autostash origin "$BRANCH_NAME" || true
+              sleep 2
+            fi
+          done
+          if [ "$PUSH_OK" != "true" ]; then
+            echo "❌ No se pudo sincronizar el estado tras 3 intentos."
+          fi
+        else
+          echo "No hay cambios en el estado de alertas para guardar."
+        fi

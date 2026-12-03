@@ -1,0 +1,20 @@
+{
+    "compras": [
+        {
+            "ticker": "SOLUSDT",
+            "nombre": "Solana",
+            "precio_compra": 65.40,
+            "fecha_compra": "2026-08-20",
+            "cantidad": 5.0,
+            "target_1_pct": 15.0,
+            "target_2_pct": 35.0,
+            "target_3_pct": 50.0,
+            "target_4_pct": 75.0,
+            "target_5_pct": 100.0,
+            "stop_loss_pct": 8.0,
+            "activo": false,
+            "alertas_enviadas": []
+        }
+    ]
+}
+

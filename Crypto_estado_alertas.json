@@ -1,0 +1,117 @@
+{
+    "radar_ia": {
+        "SOLUSDT": {
+            "precio_inicio": 98.76,
+            "fecha_inicio": "10/09/2026",
+            "fecha_hora": "2026-10-17 21:24:56",
+            "score": 75,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1
+        },
+        "POLUSDT": {
+            "precio_inicio": 0.09205,
+            "fecha_inicio": "10/09/2026",
+            "fecha_hora": "2026-09-17 01:34:43",
+            "score": 95,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2
+        },
+        "PEPEUSDT": {
+            "precio_inicio": 3.24e-06,
+            "fecha_inicio": "10/09/2026",
+            "fecha_hora": "2026-09-10 18:55:35",
+            "score": 85,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2
+        },
+        "BTCUSDT": {
+            "precio_inicio": 77169.42,
+            "fecha_inicio": "11/09/2026",
+            "fecha_hora": "2026-10-17 21:24:54",
+            "score": 75,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1
+        },
+        "ETHUSDT": {
+            "precio_inicio": 2465.35,
+            "fecha_inicio": "11/09/2026",
+            "fecha_hora": "2026-10-17 21:24:55",
+            "score": 75,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1
+        },
+        "XRPUSDT": {
+            "precio_inicio": 1.3594,
+            "fecha_inicio": "11/09/2026",
+            "fecha_hora": "2026-09-17 01:34:44",
+            "score": 95,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2
+        },
+        "ADAUSDT": {
+            "precio_inicio": 0.2114,
+            "fecha_inicio": "14/09/2026",
+            "fecha_hora": "2026-09-14 12:33:11",
+            "score": 75,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1
+        },
+        "AVAXUSDT": {
+            "precio_inicio": 7.596,
+            "fecha_inicio": "14/09/2026",
+            "fecha_hora": "2026-09-14 12:33:12",
+            "score": 75,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1
+        },
+        "OPUSDT": {
+            "precio_inicio": 0.1046,
+            "fecha_inicio": "14/09/2026",
+            "fecha_hora": "2026-09-14 15:41:59",
+            "score": 85,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2
+        },
+        "ARBUSDT": {
+            "precio_inicio": 0.1492,
+            "fecha_inicio": "15/09/2026",
+            "fecha_hora": "2026-09-17 01:34:42",
+            "score": 95,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2
+        },
+        "AAVEUSDT": {
+            "precio_inicio": 122.46,
+            "fecha_inicio": "15/09/2026",
+            "fecha_hora": "2026-10-17 21:24:52",
+            "score": 85,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2
+        },
+        "UNIUSDT": {
+            "precio_inicio": 6.348,
+            "fecha_inicio": "15/09/2026",
+            "fecha_hora": "2026-09-17 01:34:44",
+            "score": 95,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2
+        },
+        "DOGEUSDT": {
+            "precio_inicio": 0.08029,
+            "fecha_inicio": "15/09/2026",
+            "fecha_hora": "2026-09-15 21:42:23",
+            "score": 85,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2
+        },
+        "SUIUSDT": {
+            "precio_inicio": 0.9812,
+            "fecha_inicio": "17/10/2026",
+            "fecha_hora": "2026-10-17 21:24:51",
+            "score": 85,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2
+        }
+    },
+    "portafolio_ventas": {}
+}
