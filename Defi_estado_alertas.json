@@ -1,5 +1,66 @@
 {
-    "ultima_alerta_enviada": null,
-    "pools_alertados": {},
-    "ultima_actualizacion": "2026-10-04 20:32:47"
+    "ultima_alerta_enviada": "03/12/2026 15:49:39",
+    "pools_alertados": {
+        "34f93cdc-bafd-599e-a8a7-7a0dcfef332a": {
+            "simbolo": "SOL-USDC",
+            "red": "Solana",
+            "dex": "Meteora DLMM",
+            "accion": "🔮 DEFI INFINITO",
+            "tier": "INFINITO",
+            "nivel": 3,
+            "apy": 86.3,
+            "tvl": 1600856.0
+        },
+        "1b1d0f89-cbb7-50cf-b433-2dba8cd0d2ae": {
+            "simbolo": "JUP-SOL",
+            "red": "Solana",
+            "dex": "Meteora DLMM",
+            "accion": "🔮 DEFI INFINITO",
+            "tier": "INFINITO",
+            "nivel": 3,
+            "apy": 58.5,
+            "tvl": 1547916.0
+        },
+        "a5c85bc8-eb41-45c0-a520-d18d7529c0d8": {
+            "simbolo": "SOL-USDC",
+            "red": "Solana",
+            "dex": "Orca Whirlpools",
+            "accion": "🔮 DEFI INFINITO",
+            "tier": "INFINITO",
+            "nivel": 3,
+            "apy": 153.4,
+            "tvl": 16913287.0
+        },
+        "b99bcdf5-1350-4269-981e-0e9b5cccb007": {
+            "simbolo": "WETH-USDC",
+            "red": "Base",
+            "dex": "Uniswap V3",
+            "accion": "🔮 DEFI INFINITO",
+            "tier": "INFINITO",
+            "nivel": 3,
+            "apy": 242.7,
+            "tvl": 97552982.0
+        },
+        "ae6e650d-2da1-43ee-b960-2adfdf4dc2b7": {
+            "simbolo": "WETH-CBBTC",
+            "red": "Base",
+            "dex": "Uniswap V3",
+            "accion": "🔮 DEFI INFINITO",
+            "tier": "INFINITO",
+            "nivel": 3,
+            "apy": 229.0,
+            "tvl": 6658590.0
+        },
+        "d632293f-ebd7-4316-850e-9b5dd4d992f3": {
+            "simbolo": "WETH-CBBTC",
+            "red": "Base",
+            "dex": "Uniswap V3",
+            "accion": "🔮 DEFI INFINITO",
+            "tier": "INFINITO",
+            "nivel": 3,
+            "apy": 139.7,
+            "tvl": 25840688.0
+        }
+    },
+    "ultima_actualizacion": "03/12/2026 15:49:39"
 }
