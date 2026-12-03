@@ -2,8 +2,8 @@ name: Monitoreo Alertas DeFi
 
 on:
   schedule:
-    # Se ejecuta cada 5 minutos desfasado +2m (:02, :07, :12...) para evitar colision git con alertas.yml
-    - cron: '2-59/5 * * * *'
+    # Se ejecuta cada 5 minutos desfasado +2m (:03, :08, :13...) para evitar colision git con alertas.yml
+    - cron: '3-59/5 * * * *'
   workflow_dispatch: # Permite ejecutar el bot DeFi manualmente desde GitHub Web
 
 concurrency:
