@@ -111,6 +111,56 @@
             "score": 85,
             "tipo_oportunidad": "COMPRA_EXPONENCIAL",
             "nivel_prioridad": 2
+        },
+        "XPLUSDT": {
+            "ticker": "XPLUSDT",
+            "tipo_oportunidad": "COMPRA_INFINITA",
+            "nivel_prioridad": 3,
+            "precio_inicio": 0.04612,
+            "precio_alerta": 0.04612,
+            "fecha_inicio": "03/12/2026",
+            "fecha_hora": "03/12/2026 15:48:51",
+            "score": 98
+        },
+        "STRKUSDT": {
+            "ticker": "STRKUSDT",
+            "tipo_oportunidad": "COMPRA_INFINITA",
+            "nivel_prioridad": 3,
+            "precio_inicio": 0.03637,
+            "precio_alerta": 0.03637,
+            "fecha_inicio": "03/12/2026",
+            "fecha_hora": "03/12/2026 15:48:52",
+            "score": 93
+        },
+        "PENDLEUSDT": {
+            "ticker": "PENDLEUSDT",
+            "tipo_oportunidad": "COMPRA_INFINITA",
+            "nivel_prioridad": 3,
+            "precio_inicio": 1.145,
+            "precio_alerta": 1.145,
+            "fecha_inicio": "03/12/2026",
+            "fecha_hora": "03/12/2026 15:48:52",
+            "score": 91
+        },
+        "INJUSDT": {
+            "ticker": "INJUSDT",
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
+            "precio_inicio": 6.176,
+            "precio_alerta": 6.176,
+            "fecha_inicio": "03/12/2026",
+            "fecha_hora": "03/12/2026 15:48:53",
+            "score": 98
+        },
+        "NEARUSDT": {
+            "ticker": "NEARUSDT",
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
+            "precio_inicio": 3.317,
+            "precio_alerta": 3.317,
+            "fecha_inicio": "03/12/2026",
+            "fecha_hora": "03/12/2026 15:48:54",
+            "score": 94
         }
     },
     "portafolio_ventas": {}
