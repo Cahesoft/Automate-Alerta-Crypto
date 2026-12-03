@@ -226,9 +226,12 @@ def save_remote_handoff(handoff, sha, message):
 
 
 def dispatch_next_relay():
+    code, _ = gh_request("POST", "dispatches", {"event_type": "centinela-auto-relevo"})
+    if code in (200, 201, 204):
+        return True
     branch = (os.environ.get("GITHUB_REF_NAME") or "main").strip()
-    code, _ = gh_request("POST", f"actions/workflows/{WORKFLOW_FILE}/dispatches", {"ref": branch})
-    return code in (200, 201, 204)
+    code2, _ = gh_request("POST", f"actions/workflows/{WORKFLOW_FILE}/dispatches", {"ref": branch})
+    return code2 in (200, 201, 204)
 
 
 def extract_required_usdt_symbols(positions):
