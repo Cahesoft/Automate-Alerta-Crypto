@@ -223,6 +223,16 @@
             "fecha_inicio": "03/12/2026",
             "fecha_hora": "03/12/2026 19:13:51",
             "score": 97
+        },
+        "ONDOUSDT": {
+            "ticker": "ONDOUSDT",
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
+            "precio_inicio": 0.2678,
+            "precio_alerta": 0.2678,
+            "fecha_inicio": "03/12/2026",
+            "fecha_hora": "03/12/2026 20:51:21",
+            "score": 92
         }
     },
     "portafolio_ventas": {}
