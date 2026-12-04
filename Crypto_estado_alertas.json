@@ -213,6 +213,16 @@
             "fecha_inicio": "03/12/2026",
             "fecha_hora": "03/12/2026 19:08:51",
             "score": 98
+        },
+        "TRXUSDT": {
+            "ticker": "TRXUSDT",
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
+            "precio_inicio": 0.2823,
+            "precio_alerta": 0.2823,
+            "fecha_inicio": "03/12/2026",
+            "fecha_hora": "03/12/2026 19:13:51",
+            "score": 97
         }
     },
     "portafolio_ventas": {}
