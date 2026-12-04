@@ -27,10 +27,11 @@
         "BTCUSDT": {
             "precio_inicio": 77169.42,
             "fecha_inicio": "11/09/2026",
-            "fecha_hora": "2026-10-17 21:24:54",
-            "score": 75,
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1
+            "fecha_hora": "03/12/2026 19:03:50",
+            "score": 98,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
+            "precio_alerta": 52929.41
         },
         "ETHUSDT": {
             "precio_inicio": 2465.35,
@@ -191,6 +192,16 @@
             "precio_alerta": 65.43,
             "fecha_inicio": "03/12/2026",
             "fecha_hora": "03/12/2026 16:30:17",
+            "score": 98
+        },
+        "JSTUSDT": {
+            "ticker": "JSTUSDT",
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
+            "precio_inicio": 0.1523,
+            "precio_alerta": 0.1523,
+            "fecha_inicio": "03/12/2026",
+            "fecha_hora": "03/12/2026 19:03:51",
             "score": 98
         }
     },
