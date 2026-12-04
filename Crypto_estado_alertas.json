@@ -257,6 +257,16 @@
             "fecha_inicio": "03/12/2026",
             "fecha_hora": "03/12/2026 23:51:04",
             "score": 91
+        },
+        "HBARUSDT": {
+            "ticker": "HBARUSDT",
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
+            "precio_inicio": 0.04735,
+            "precio_alerta": 0.04735,
+            "fecha_inicio": "04/12/2026",
+            "fecha_hora": "04/12/2026 11:36:24",
+            "score": 90
         }
     },
     "portafolio_ventas": {}
