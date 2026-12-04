@@ -15,17 +15,17 @@
       "entry_price": 0.1405,
       "stop_loss_price": 0.132,
       "upper_target_price": 0,
-      "current_price": 0.1332,
+      "current_price": 0.132,
       "breakeven_price": 0.1616,
       "highest_price_seen": 0.1524,
       "trailing_stop_active": false,
       "breakeven_notified": false,
       "proximity_warn_notified": true,
-      "stop_loss_triggered": false,
-      "status": "⚠️ CERCA DEL STOP LOSS",
+      "stop_loss_triggered": true,
+      "status": "🚨 STOP LOSS ALCANZADO",
       "targets_notified": []
     }
   ],
   "fuente_precio": "Binance Vision",
-  "ultimo_latido_utc": "2026-12-04T20:26:32Z"
+  "ultimo_latido_utc": "2026-12-04T20:31:27Z"
 }
