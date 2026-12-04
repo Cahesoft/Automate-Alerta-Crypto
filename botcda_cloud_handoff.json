@@ -5,7 +5,7 @@
   "intervalo_segundos": 3,
   "pulso_vida_segundos": 60,
   "pulso_editar_mensaje": true,
-  "live_message_id": 1725,
+  "live_message_id": 1726,
   "posiciones": [
     {
       "symbol": "ADAUSDT",
@@ -15,7 +15,7 @@
       "entry_price": 0.1405,
       "stop_loss_price": 0.132,
       "upper_target_price": 0,
-      "current_price": 0.1379,
+      "current_price": 0.138,
       "breakeven_price": 0.1616,
       "highest_price_seen": 0.1524,
       "trailing_stop_active": false,
@@ -27,5 +27,5 @@
     }
   ],
   "fuente_precio": "Binance Vision",
-  "ultimo_latido_utc": "2026-12-04T09:32:19Z"
+  "ultimo_latido_utc": "2026-12-04T09:32:32Z"
 }
