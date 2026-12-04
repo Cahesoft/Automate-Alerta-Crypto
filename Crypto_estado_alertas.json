@@ -52,10 +52,11 @@
         "ADAUSDT": {
             "precio_inicio": 0.2114,
             "fecha_inicio": "14/09/2026",
-            "fecha_hora": "2026-09-14 12:33:11",
-            "score": 75,
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1
+            "fecha_hora": "03/12/2026 21:37:47",
+            "score": 89,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
+            "precio_alerta": 0.141
         },
         "AVAXUSDT": {
             "precio_inicio": 7.596,
