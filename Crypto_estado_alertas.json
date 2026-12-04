@@ -278,6 +278,16 @@
             "fecha_inicio": "04/12/2026",
             "fecha_hora": "04/12/2026 11:41:23",
             "score": 90
+        },
+        "LDOUSDT": {
+            "ticker": "LDOUSDT",
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_inicio": 0.2105,
+            "precio_alerta": 0.2105,
+            "fecha_inicio": "04/12/2026",
+            "fecha_hora": "04/12/2026 15:12:07",
+            "score": 90
         }
     },
     "portafolio_ventas": {}
