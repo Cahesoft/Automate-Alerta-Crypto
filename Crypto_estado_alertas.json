@@ -244,6 +244,16 @@
             "fecha_inicio": "03/12/2026",
             "fecha_hora": "03/12/2026 21:31:21",
             "score": 90
+        },
+        "BNBUSDT": {
+            "ticker": "BNBUSDT",
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
+            "precio_inicio": 507.3,
+            "precio_alerta": 507.3,
+            "fecha_inicio": "03/12/2026",
+            "fecha_hora": "03/12/2026 23:51:04",
+            "score": 91
         }
     },
     "portafolio_ventas": {}
