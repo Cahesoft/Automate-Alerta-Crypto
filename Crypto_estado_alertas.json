@@ -12,10 +12,11 @@
         "POLUSDT": {
             "precio_inicio": 0.09205,
             "fecha_inicio": "10/09/2026",
-            "fecha_hora": "2026-09-17 01:34:43",
-            "score": 95,
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2
+            "fecha_hora": "04/12/2026 15:02:08",
+            "score": 90,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_alerta": 0.06626
         },
         "PEPEUSDT": {
             "precio_inicio": 3.24e-06,
