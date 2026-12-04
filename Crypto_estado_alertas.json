@@ -73,11 +73,11 @@
         "OPUSDT": {
             "precio_inicio": 0.1046,
             "fecha_inicio": "14/09/2026",
-            "fecha_hora": "03/12/2026 17:10:17",
-            "score": 98,
-            "tipo_oportunidad": "COMPRA_INFINITA",
-            "nivel_prioridad": 3,
-            "precio_alerta": 0.0734
+            "fecha_hora": "04/12/2026 17:47:02",
+            "score": 80,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_alerta": 0.0674
         },
         "ARBUSDT": {
             "precio_inicio": 0.1492,
@@ -122,13 +122,13 @@
         },
         "XPLUSDT": {
             "ticker": "XPLUSDT",
-            "tipo_oportunidad": "COMPRA_INFINITA",
-            "nivel_prioridad": 3,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
             "precio_inicio": 0.04612,
-            "precio_alerta": 0.04612,
+            "precio_alerta": 0.04414,
             "fecha_inicio": "03/12/2026",
-            "fecha_hora": "03/12/2026 15:48:51",
-            "score": 98
+            "fecha_hora": "04/12/2026 17:47:01",
+            "score": 82
         },
         "STRKUSDT": {
             "ticker": "STRKUSDT",
@@ -299,6 +299,26 @@
             "fecha_inicio": "04/12/2026",
             "fecha_hora": "04/12/2026 16:29:28",
             "score": 91
+        },
+        "ASTERUSDT": {
+            "ticker": "ASTERUSDT",
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_inicio": 0.3749,
+            "precio_alerta": 0.3749,
+            "fecha_inicio": "04/12/2026",
+            "fecha_hora": "04/12/2026 17:47:05",
+            "score": 77
+        },
+        "ZROUSDT": {
+            "ticker": "ZROUSDT",
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_inicio": 0.768,
+            "precio_alerta": 0.768,
+            "fecha_inicio": "04/12/2026",
+            "fecha_hora": "04/12/2026 17:47:06",
+            "score": 75
         }
     },
     "portafolio_ventas": {}
