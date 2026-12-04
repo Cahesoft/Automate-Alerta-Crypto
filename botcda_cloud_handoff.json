@@ -5,7 +5,7 @@
   "intervalo_segundos": 3,
   "pulso_vida_segundos": 60,
   "pulso_editar_mensaje": true,
-  "live_message_id": 1730,
+  "live_message_id": 1733,
   "posiciones": [
     {
       "symbol": "ADAUSDT",
@@ -27,5 +27,5 @@
     }
   ],
   "fuente_precio": "Binance Vision",
-  "ultimo_latido_utc": "2026-12-04T12:02:59Z"
+  "ultimo_latido_utc": "2026-12-04T12:03:10Z"
 }
