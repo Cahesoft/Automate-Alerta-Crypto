@@ -3,10 +3,11 @@
         "SOLUSDT": {
             "precio_inicio": 98.76,
             "fecha_inicio": "10/09/2026",
-            "fecha_hora": "2026-10-17 21:24:56",
-            "score": 75,
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1
+            "fecha_hora": "04/12/2026 01:18:24",
+            "score": 92,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
+            "precio_alerta": 67.33
         },
         "POLUSDT": {
             "precio_inicio": 0.09205,
@@ -61,10 +62,11 @@
         "AVAXUSDT": {
             "precio_inicio": 7.596,
             "fecha_inicio": "14/09/2026",
-            "fecha_hora": "2026-09-14 12:33:12",
-            "score": 75,
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1
+            "fecha_hora": "04/12/2026 01:18:26",
+            "score": 91,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
+            "precio_alerta": 6.121
         },
         "OPUSDT": {
             "precio_inicio": 0.1046,
