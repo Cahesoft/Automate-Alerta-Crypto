@@ -1,16 +1,6 @@
 {
-    "ultima_alerta_enviada": "03/12/2026 20:26:31",
+    "ultima_alerta_enviada": "03/12/2026 21:26:59",
     "pools_alertados": {
-        "12edc6f3-4926-4b4f-b97c-38ef6a458574": {
-            "simbolo": "WSOL-USDC",
-            "red": "Solana",
-            "dex": "Raydium AMM",
-            "accion": "🔮 DEFI INFINITO",
-            "tier": "INFINITO",
-            "nivel": 3,
-            "apy": 46.0,
-            "tvl": 10266900.0
-        },
         "48119ee8-2175-5f86-b142-87ad91f4909d": {
             "simbolo": "SOL-NEAR",
             "red": "Solana",
@@ -18,18 +8,28 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 504.8,
-            "tvl": 1166593.0
+            "apy": 500.6,
+            "tvl": 1171369.0
         },
-        "1b1d0f89-cbb7-50cf-b433-2dba8cd0d2ae": {
-            "simbolo": "JUP-SOL",
+        "a5c85bc8-eb41-45c0-a520-d18d7529c0d8": {
+            "simbolo": "SOL-USDC",
             "red": "Solana",
-            "dex": "Meteora DLMM",
+            "dex": "Orca Whirlpools",
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 73.3,
-            "tvl": 1620940.0
+            "apy": 183.7,
+            "tvl": 17739404.0
+        },
+        "709f121d-d3b4-44da-b3d0-47bc16f5400b": {
+            "simbolo": "WSOL-USDC",
+            "red": "Solana",
+            "dex": "Raydium AMM",
+            "accion": "🔮 DEFI INFINITO",
+            "tier": "INFINITO",
+            "nivel": 3,
+            "apy": 116.3,
+            "tvl": 5420990.0
         },
         "b99bcdf5-1350-4269-981e-0e9b5cccb007": {
             "simbolo": "WETH-USDC",
@@ -62,5 +62,5 @@
             "tvl": 25840688.0
         }
     },
-    "ultima_actualizacion": "03/12/2026 21:21:59"
+    "ultima_actualizacion": "03/12/2026 21:26:59"
 }
