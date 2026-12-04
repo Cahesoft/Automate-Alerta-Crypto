@@ -203,6 +203,16 @@
             "fecha_inicio": "03/12/2026",
             "fecha_hora": "03/12/2026 19:03:51",
             "score": 98
+        },
+        "XLMUSDT": {
+            "ticker": "XLMUSDT",
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
+            "precio_inicio": 0.117,
+            "precio_alerta": 0.117,
+            "fecha_inicio": "03/12/2026",
+            "fecha_hora": "03/12/2026 19:08:51",
+            "score": 98
         }
     },
     "portafolio_ventas": {}
