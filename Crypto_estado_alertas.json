@@ -82,11 +82,11 @@
         "ARBUSDT": {
             "precio_inicio": 0.1492,
             "fecha_inicio": "15/09/2026",
-            "fecha_hora": "04/12/2026 16:19:28",
-            "score": 84,
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
-            "precio_alerta": 0.1213
+            "fecha_hora": "04/12/2026 16:29:27",
+            "score": 94,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
+            "precio_alerta": 0.1197
         },
         "AAVEUSDT": {
             "precio_inicio": 122.46,
@@ -289,6 +289,16 @@
             "fecha_inicio": "04/12/2026",
             "fecha_hora": "04/12/2026 15:12:07",
             "score": 90
+        },
+        "PYTHUSDT": {
+            "ticker": "PYTHUSDT",
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_inicio": 0.04148,
+            "precio_alerta": 0.04148,
+            "fecha_inicio": "04/12/2026",
+            "fecha_hora": "04/12/2026 16:29:28",
+            "score": 91
         }
     },
     "portafolio_ventas": {}
