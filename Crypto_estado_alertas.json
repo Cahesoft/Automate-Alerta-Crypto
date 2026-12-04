@@ -233,6 +233,16 @@
             "fecha_inicio": "03/12/2026",
             "fecha_hora": "03/12/2026 20:51:21",
             "score": 92
+        },
+        "ICPUSDT": {
+            "ticker": "ICPUSDT",
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
+            "precio_inicio": 1.868,
+            "precio_alerta": 1.868,
+            "fecha_inicio": "03/12/2026",
+            "fecha_hora": "03/12/2026 21:31:21",
+            "score": 90
         }
     },
     "portafolio_ventas": {}
