@@ -37,10 +37,11 @@
         "ETHUSDT": {
             "precio_inicio": 2465.35,
             "fecha_inicio": "11/09/2026",
-            "fecha_hora": "2026-10-17 21:24:55",
-            "score": 75,
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1
+            "fecha_hora": "04/12/2026 05:04:41",
+            "score": 91,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
+            "precio_alerta": 1547.15
         },
         "XRPUSDT": {
             "precio_inicio": 1.3594,
