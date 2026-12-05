@@ -339,6 +339,16 @@
             "fecha_inicio": "04/12/2026",
             "fecha_hora": "04/12/2026 19:14:54",
             "score": 98
+        },
+        "CAKEUSDT": {
+            "ticker": "CAKEUSDT",
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
+            "precio_inicio": 1.244,
+            "precio_alerta": 1.244,
+            "fecha_inicio": "04/12/2026",
+            "fecha_hora": "04/12/2026 21:23:12",
+            "score": 98
         }
     },
     "portafolio_ventas": {}
