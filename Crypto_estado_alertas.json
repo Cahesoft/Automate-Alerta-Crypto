@@ -409,6 +409,16 @@
             "fecha_inicio": "05/12/2026",
             "fecha_hora": "05/12/2026 07:41:24",
             "score": 91
+        },
+        "DOTUSDT": {
+            "ticker": "DOTUSDT",
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
+            "precio_inicio": 0.503,
+            "precio_alerta": 0.503,
+            "fecha_inicio": "05/12/2026",
+            "fecha_hora": "05/12/2026 18:35:28",
+            "score": 98
         }
     },
     "portafolio_ventas": {}
