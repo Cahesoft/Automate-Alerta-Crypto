@@ -379,6 +379,16 @@
             "fecha_inicio": "04/12/2026",
             "fecha_hora": "04/12/2026 23:32:14",
             "score": 98
+        },
+        "MONUSDT": {
+            "ticker": "MONUSDT",
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
+            "precio_inicio": 0.007675,
+            "precio_alerta": 0.007675,
+            "fecha_inicio": "05/12/2026",
+            "fecha_hora": "05/12/2026 05:32:54",
+            "score": 98
         }
     },
     "portafolio_ventas": {}
