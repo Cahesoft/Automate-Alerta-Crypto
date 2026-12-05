@@ -329,6 +329,16 @@
             "fecha_inicio": "04/12/2026",
             "fecha_hora": "04/12/2026 19:04:55",
             "score": 90
+        },
+        "ETHFIUSDT": {
+            "ticker": "ETHFIUSDT",
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
+            "precio_inicio": 0.3637,
+            "precio_alerta": 0.3637,
+            "fecha_inicio": "04/12/2026",
+            "fecha_hora": "04/12/2026 19:14:54",
+            "score": 98
         }
     },
     "portafolio_ventas": {}
