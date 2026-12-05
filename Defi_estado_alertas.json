@@ -1,5 +1,5 @@
 {
-    "ultima_alerta_enviada": "04/12/2026 19:26:54",
+    "ultima_alerta_enviada": "04/12/2026 20:22:27",
     "pools_alertados": {
         "48119ee8-2175-5f86-b142-87ad91f4909d": {
             "simbolo": "SOL-NEAR",
@@ -21,15 +21,15 @@
             "apy": 227.0,
             "tvl": 13790438.0
         },
-        "1b1d0f89-cbb7-50cf-b433-2dba8cd0d2ae": {
-            "simbolo": "JUP-SOL",
+        "34f93cdc-bafd-599e-a8a7-7a0dcfef332a": {
+            "simbolo": "SOL-USDC",
             "red": "Solana",
             "dex": "Meteora DLMM",
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 139.4,
-            "tvl": 1336116.0
+            "apy": 139.6,
+            "tvl": 1283620.0
         },
         "ae6e650d-2da1-43ee-b960-2adfdf4dc2b7": {
             "simbolo": "WETH-CBBTC",
@@ -51,16 +51,16 @@
             "apy": 132.4,
             "tvl": 2080988.0
         },
-        "b99bcdf5-1350-4269-981e-0e9b5cccb007": {
+        "94594b8f-fd0c-48c3-b760-87c8e56b64fa": {
             "simbolo": "WETH-USDC",
-            "red": "Base",
+            "red": "Arbitrum",
             "dex": "Uniswap V3",
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 206.1,
-            "tvl": 98711257.0
+            "apy": 58.2,
+            "tvl": 2816535.0
         }
     },
-    "ultima_actualizacion": "04/12/2026 20:17:26"
+    "ultima_actualizacion": "04/12/2026 20:22:27"
 }
