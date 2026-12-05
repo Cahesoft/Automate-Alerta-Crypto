@@ -399,6 +399,16 @@
             "fecha_inicio": "05/12/2026",
             "fecha_hora": "05/12/2026 07:11:24",
             "score": 98
+        },
+        "COMPUSDT": {
+            "ticker": "COMPUSDT",
+            "tipo_oportunidad": "COMPRA_INFINITA",
+            "nivel_prioridad": 3,
+            "precio_inicio": 13.35,
+            "precio_alerta": 13.35,
+            "fecha_inicio": "05/12/2026",
+            "fecha_hora": "05/12/2026 07:41:24",
+            "score": 91
         }
     },
     "portafolio_ventas": {}
