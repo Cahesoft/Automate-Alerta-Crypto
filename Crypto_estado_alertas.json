@@ -359,6 +359,16 @@
             "fecha_inicio": "04/12/2026",
             "fecha_hora": "04/12/2026 21:33:13",
             "score": 97
+        },
+        "RENDERUSDT": {
+            "ticker": "RENDERUSDT",
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
+            "precio_inicio": 1.034,
+            "precio_alerta": 1.034,
+            "fecha_inicio": "04/12/2026",
+            "fecha_hora": "04/12/2026 22:14:40",
+            "score": 98
         }
     },
     "portafolio_ventas": {}
