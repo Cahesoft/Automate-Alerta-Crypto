@@ -73,11 +73,11 @@
         "OPUSDT": {
             "precio_inicio": 0.1046,
             "fecha_inicio": "14/09/2026",
-            "fecha_hora": "04/12/2026 17:47:02",
-            "score": 80,
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
-            "precio_alerta": 0.0674
+            "fecha_hora": "04/12/2026 19:04:54",
+            "score": 90,
+            "tipo_oportunidad": "COMPRA_INFINITA",
+            "nivel_prioridad": 3,
+            "precio_alerta": 0.0612
         },
         "ARBUSDT": {
             "precio_inicio": 0.1492,
@@ -132,13 +132,13 @@
         },
         "STRKUSDT": {
             "ticker": "STRKUSDT",
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
+            "tipo_oportunidad": "COMPRA_INFINITA",
+            "nivel_prioridad": 3,
             "precio_inicio": 0.03637,
-            "precio_alerta": 0.03244,
+            "precio_alerta": 0.03234,
             "fecha_inicio": "03/12/2026",
-            "fecha_hora": "04/12/2026 16:24:28",
-            "score": 83
+            "fecha_hora": "04/12/2026 19:04:54",
+            "score": 93
         },
         "PENDLEUSDT": {
             "ticker": "PENDLEUSDT",
@@ -319,6 +319,16 @@
             "fecha_inicio": "04/12/2026",
             "fecha_hora": "04/12/2026 17:47:06",
             "score": 75
+        },
+        "APTUSDT": {
+            "ticker": "APTUSDT",
+            "tipo_oportunidad": "COMPRA_INFINITA",
+            "nivel_prioridad": 3,
+            "precio_inicio": 0.3119,
+            "precio_alerta": 0.3119,
+            "fecha_inicio": "04/12/2026",
+            "fecha_hora": "04/12/2026 19:04:55",
+            "score": 90
         }
     },
     "portafolio_ventas": {}
