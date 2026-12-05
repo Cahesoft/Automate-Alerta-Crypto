@@ -369,6 +369,16 @@
             "fecha_inicio": "04/12/2026",
             "fecha_hora": "04/12/2026 22:14:40",
             "score": 98
+        },
+        "RAYUSDT": {
+            "ticker": "RAYUSDT",
+            "tipo_oportunidad": "COMPRA_INFINITA",
+            "nivel_prioridad": 3,
+            "precio_inicio": 1.0915,
+            "precio_alerta": 1.0915,
+            "fecha_inicio": "04/12/2026",
+            "fecha_hora": "04/12/2026 23:32:14",
+            "score": 98
         }
     },
     "portafolio_ventas": {}
