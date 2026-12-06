@@ -402,13 +402,13 @@
         },
         "COMPUSDT": {
             "ticker": "COMPUSDT",
-            "tipo_oportunidad": "COMPRA_INFINITA",
-            "nivel_prioridad": 3,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
             "precio_inicio": 13.35,
-            "precio_alerta": 13.35,
+            "precio_alerta": 11.4,
             "fecha_inicio": "05/12/2026",
-            "fecha_hora": "05/12/2026 07:41:24",
-            "score": 91
+            "fecha_hora": "06/12/2026 14:53:00",
+            "score": 90
         },
         "DOTUSDT": {
             "ticker": "DOTUSDT",
