@@ -372,13 +372,13 @@
         },
         "RAYUSDT": {
             "ticker": "RAYUSDT",
-            "tipo_oportunidad": "COMPRA_INFINITA",
-            "nivel_prioridad": 3,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
             "precio_inicio": 1.0915,
-            "precio_alerta": 1.0915,
+            "precio_alerta": 1.2414,
             "fecha_inicio": "04/12/2026",
-            "fecha_hora": "04/12/2026 23:32:14",
-            "score": 98
+            "fecha_hora": "06/12/2026 13:55:16",
+            "score": 91
         },
         "MONUSDT": {
             "ticker": "MONUSDT",
