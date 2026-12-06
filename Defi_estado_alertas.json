@@ -1,5 +1,5 @@
 {
-    "ultima_alerta_enviada": "06/12/2026 08:23:05",
+    "ultima_alerta_enviada": "06/12/2026 09:23:32",
     "pools_alertados": {
         "48119ee8-2175-5f86-b142-87ad91f4909d": {
             "simbolo": "SOL-NEAR",
@@ -8,8 +8,18 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 193.8,
-            "tvl": 1299351.0
+            "apy": 181.6,
+            "tvl": 1326242.0
+        },
+        "6dc30ef3-d497-497c-91f3-b4ccb817a8b9": {
+            "simbolo": "SOL-CBBTC",
+            "red": "Solana",
+            "dex": "Orca Whirlpools",
+            "accion": "🔮 DEFI INFINITO",
+            "tier": "INFINITO",
+            "nivel": 3,
+            "apy": 86.0,
+            "tvl": 4191914.0
         },
         "34f93cdc-bafd-599e-a8a7-7a0dcfef332a": {
             "simbolo": "SOL-USDC",
@@ -18,18 +28,8 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 79.4,
-            "tvl": 1296726.0
-        },
-        "1b1d0f89-cbb7-50cf-b433-2dba8cd0d2ae": {
-            "simbolo": "JUP-SOL",
-            "red": "Solana",
-            "dex": "Meteora DLMM",
-            "accion": "🔮 DEFI INFINITO",
-            "tier": "INFINITO",
-            "nivel": 3,
-            "apy": 67.7,
-            "tvl": 1393835.0
+            "apy": 73.3,
+            "tvl": 1319789.0
         },
         "5f229682-5d41-4330-9b50-9bf2d2f1af79": {
             "simbolo": "USDC-CBBTC",
@@ -62,5 +62,5 @@
             "tvl": 6156522.0
         }
     },
-    "ultima_actualizacion": "06/12/2026 09:18:31"
+    "ultima_actualizacion": "06/12/2026 09:23:32"
 }
