@@ -322,13 +322,13 @@
         },
         "APTUSDT": {
             "ticker": "APTUSDT",
-            "tipo_oportunidad": "COMPRA_INFINITA",
-            "nivel_prioridad": 3,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
             "precio_inicio": 0.3119,
-            "precio_alerta": 0.3119,
+            "precio_alerta": 0.3811,
             "fecha_inicio": "04/12/2026",
-            "fecha_hora": "04/12/2026 19:04:55",
-            "score": 90
+            "fecha_hora": "06/12/2026 11:31:18",
+            "score": 93
         },
         "ETHFIUSDT": {
             "ticker": "ETHFIUSDT",
