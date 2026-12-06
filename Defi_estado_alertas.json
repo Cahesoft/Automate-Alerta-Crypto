@@ -1,16 +1,6 @@
 {
-    "ultima_alerta_enviada": "05/12/2026 22:24:04",
+    "ultima_alerta_enviada": "06/12/2026 03:46:34",
     "pools_alertados": {
-        "12edc6f3-4926-4b4f-b97c-38ef6a458574": {
-            "simbolo": "WSOL-USDC",
-            "red": "Solana",
-            "dex": "Raydium AMM",
-            "accion": "🔮 DEFI INFINITO",
-            "tier": "INFINITO",
-            "nivel": 3,
-            "apy": 49.2,
-            "tvl": 9535186.0
-        },
         "48119ee8-2175-5f86-b142-87ad91f4909d": {
             "simbolo": "SOL-NEAR",
             "red": "Solana",
@@ -18,8 +8,8 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 225.4,
-            "tvl": 1274078.0
+            "apy": 224.0,
+            "tvl": 1266143.0
         },
         "34f93cdc-bafd-599e-a8a7-7a0dcfef332a": {
             "simbolo": "SOL-USDC",
@@ -28,8 +18,18 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 86.3,
-            "tvl": 1277981.0
+            "apy": 87.5,
+            "tvl": 1268688.0
+        },
+        "1b1d0f89-cbb7-50cf-b433-2dba8cd0d2ae": {
+            "simbolo": "JUP-SOL",
+            "red": "Solana",
+            "dex": "Meteora DLMM",
+            "accion": "🔮 DEFI INFINITO",
+            "tier": "INFINITO",
+            "nivel": 3,
+            "apy": 70.0,
+            "tvl": 1339447.0
         },
         "ae6e650d-2da1-43ee-b960-2adfdf4dc2b7": {
             "simbolo": "WETH-CBBTC",
@@ -38,8 +38,8 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 369.2,
-            "tvl": 5683773.0
+            "apy": 343.9,
+            "tvl": 5965483.0
         },
         "b99bcdf5-1350-4269-981e-0e9b5cccb007": {
             "simbolo": "WETH-USDC",
@@ -48,8 +48,8 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 324.1,
-            "tvl": 68411331.0
+            "apy": 307.6,
+            "tvl": 69462088.0
         },
         "d632293f-ebd7-4316-850e-9b5dd4d992f3": {
             "simbolo": "WETH-CBBTC",
@@ -58,9 +58,9 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 191.2,
-            "tvl": 17229134.0
+            "apy": 171.0,
+            "tvl": 17420771.0
         }
     },
-    "ultima_actualizacion": "06/12/2026 03:46:19"
+    "ultima_actualizacion": "06/12/2026 03:46:34"
 }
