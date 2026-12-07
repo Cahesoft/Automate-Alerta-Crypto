@@ -64,11 +64,11 @@
         "AVAXUSDT": {
             "precio_inicio": 7.596,
             "fecha_inicio": "14/09/2026",
-            "fecha_hora": "04/12/2026 01:18:26",
-            "score": 91,
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
-            "precio_alerta": 6.121
+            "fecha_hora": "07/12/2026 09:45:38",
+            "score": 81,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_alerta": 5.618
         },
         "OPUSDT": {
             "precio_inicio": 0.1046,
