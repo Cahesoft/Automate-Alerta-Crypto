@@ -142,13 +142,13 @@
         },
         "PENDLEUSDT": {
             "ticker": "PENDLEUSDT",
-            "tipo_oportunidad": "COMPRA_INFINITA",
-            "nivel_prioridad": 3,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
             "precio_inicio": 1.145,
-            "precio_alerta": 1.145,
+            "precio_alerta": 0.952,
             "fecha_inicio": "03/12/2026",
-            "fecha_hora": "03/12/2026 15:48:52",
-            "score": 91
+            "fecha_hora": "08/12/2026 09:57:26",
+            "score": 83
         },
         "INJUSDT": {
             "ticker": "INJUSDT",
