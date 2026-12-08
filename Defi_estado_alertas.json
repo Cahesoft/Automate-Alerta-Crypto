@@ -1,5 +1,5 @@
 {
-    "ultima_alerta_enviada": "08/12/2026 04:25:48",
+    "ultima_alerta_enviada": "08/12/2026 12:24:51",
     "pools_alertados": {
         "48119ee8-2175-5f86-b142-87ad91f4909d": {
             "simbolo": "SOL-NEAR",
@@ -8,8 +8,8 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 152.6,
-            "tvl": 1346492.0
+            "apy": 158.3,
+            "tvl": 1294887.0
         },
         "6dc30ef3-d497-497c-91f3-b4ccb817a8b9": {
             "simbolo": "SOL-CBBTC",
@@ -18,8 +18,8 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 73.6,
-            "tvl": 3851472.0
+            "apy": 63.2,
+            "tvl": 3780484.0
         },
         "34f93cdc-bafd-599e-a8a7-7a0dcfef332a": {
             "simbolo": "SOL-USDC",
@@ -28,8 +28,8 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 46.6,
-            "tvl": 1280734.0
+            "apy": 61.1,
+            "tvl": 1280888.0
         },
         "b99bcdf5-1350-4269-981e-0e9b5cccb007": {
             "simbolo": "WETH-USDC",
@@ -38,8 +38,8 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 78.8,
-            "tvl": 72292731.0
+            "apy": 69.4,
+            "tvl": 71380676.0
         },
         "5f229682-5d41-4330-9b50-9bf2d2f1af79": {
             "simbolo": "USDC-CBBTC",
@@ -48,19 +48,19 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 73.1,
-            "tvl": 1531070.0
+            "apy": 58.8,
+            "tvl": 1549628.0
         },
-        "d632293f-ebd7-4316-850e-9b5dd4d992f3": {
-            "simbolo": "WETH-CBBTC",
+        "9c3c95ef-5e04-4c75-b7ec-6a59a9ea904b": {
+            "simbolo": "USDC-CBBTC",
             "red": "Base",
             "dex": "Uniswap V3",
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 52.9,
-            "tvl": 19305764.0
+            "apy": 48.6,
+            "tvl": 4195967.0
         }
     },
-    "ultima_actualizacion": "08/12/2026 12:19:50"
+    "ultima_actualizacion": "08/12/2026 12:24:51"
 }
