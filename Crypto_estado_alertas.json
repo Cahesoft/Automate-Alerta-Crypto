@@ -132,13 +132,13 @@
         },
         "STRKUSDT": {
             "ticker": "STRKUSDT",
-            "tipo_oportunidad": "COMPRA_INFINITA",
-            "nivel_prioridad": 3,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
             "precio_inicio": 0.03637,
-            "precio_alerta": 0.03234,
+            "precio_alerta": 0.05343,
             "fecha_inicio": "03/12/2026",
-            "fecha_hora": "04/12/2026 19:04:54",
-            "score": 93
+            "fecha_hora": "07/12/2026 19:07:07",
+            "score": 83
         },
         "PENDLEUSDT": {
             "ticker": "PENDLEUSDT",
@@ -419,6 +419,16 @@
             "fecha_inicio": "05/12/2026",
             "fecha_hora": "05/12/2026 18:35:28",
             "score": 98
+        },
+        "FFUSDT": {
+            "ticker": "FFUSDT",
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_inicio": 0.05288,
+            "precio_alerta": 0.05288,
+            "fecha_inicio": "07/12/2026",
+            "fecha_hora": "07/12/2026 19:07:06",
+            "score": 84
         }
     },
     "portafolio_ventas": {}
