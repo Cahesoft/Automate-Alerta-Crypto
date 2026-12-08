@@ -429,6 +429,16 @@
             "fecha_inicio": "07/12/2026",
             "fecha_hora": "07/12/2026 19:07:06",
             "score": 84
+        },
+        "ATOMUSDT": {
+            "ticker": "ATOMUSDT",
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_inicio": 1.056,
+            "precio_alerta": 1.056,
+            "fecha_inicio": "08/12/2026",
+            "fecha_hora": "08/12/2026 01:28:29",
+            "score": 88
         }
     },
     "portafolio_ventas": {}
