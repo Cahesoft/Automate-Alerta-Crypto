@@ -450,6 +450,16 @@
             "fecha_inicio": "09/12/2026",
             "fecha_hora": "09/12/2026 14:05:58",
             "score": 98
+        },
+        "AEROUSDT": {
+            "ticker": "AEROUSDT",
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
+            "precio_inicio": 0.3296,
+            "precio_alerta": 0.3296,
+            "fecha_inicio": "09/12/2026",
+            "fecha_hora": "09/12/2026 15:49:28",
+            "score": 89
         }
     },
     "portafolio_ventas": {}
