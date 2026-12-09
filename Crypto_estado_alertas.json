@@ -422,13 +422,13 @@
         },
         "FFUSDT": {
             "ticker": "FFUSDT",
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
             "precio_inicio": 0.05288,
-            "precio_alerta": 0.05463,
+            "precio_alerta": 0.05469,
             "fecha_inicio": "07/12/2026",
-            "fecha_hora": "09/12/2026 07:54:54",
-            "score": 88
+            "fecha_hora": "09/12/2026 07:59:56",
+            "score": 84
         },
         "ATOMUSDT": {
             "ticker": "ATOMUSDT",
