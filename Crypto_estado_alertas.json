@@ -443,13 +443,13 @@
         },
         "KATUSDT": {
             "ticker": "KATUSDT",
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
             "precio_inicio": 0.0028,
-            "precio_alerta": 0.00253,
+            "precio_alerta": 0.00258,
             "fecha_inicio": "09/12/2026",
-            "fecha_hora": "09/12/2026 11:42:08",
-            "score": 82
+            "fecha_hora": "09/12/2026 11:47:09",
+            "score": 90
         }
     },
     "portafolio_ventas": {}
