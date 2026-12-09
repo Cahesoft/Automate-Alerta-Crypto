@@ -1,5 +1,5 @@
 {
-    "ultima_alerta_enviada": "09/12/2026 05:23:40",
+    "ultima_alerta_enviada": "09/12/2026 10:25:44",
     "pools_alertados": {
         "48119ee8-2175-5f86-b142-87ad91f4909d": {
             "simbolo": "SOL-NEAR",
@@ -8,8 +8,18 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 97.2,
-            "tvl": 1299349.0
+            "apy": 98.3,
+            "tvl": 1334358.0
+        },
+        "6dc30ef3-d497-497c-91f3-b4ccb817a8b9": {
+            "simbolo": "SOL-CBBTC",
+            "red": "Solana",
+            "dex": "Orca Whirlpools",
+            "accion": "🔮 DEFI INFINITO",
+            "tier": "INFINITO",
+            "nivel": 3,
+            "apy": 45.5,
+            "tvl": 4028345.0
         },
         "a5c85bc8-eb41-45c0-a520-d18d7529c0d8": {
             "simbolo": "SOL-USDC",
@@ -18,18 +28,8 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 68.9,
-            "tvl": 14802439.0
-        },
-        "4d901951-dd0f-5a6c-b32f-e16b8cfe9e7c": {
-            "simbolo": "SOL-USDC",
-            "red": "Solana",
-            "dex": "Meteora DLMM",
-            "accion": "🔮 DEFI INFINITO",
-            "tier": "INFINITO",
-            "nivel": 3,
-            "apy": 68.0,
-            "tvl": 2218574.0
+            "apy": 73.8,
+            "tvl": 14840556.0
         },
         "b99bcdf5-1350-4269-981e-0e9b5cccb007": {
             "simbolo": "WETH-USDC",
@@ -38,8 +38,8 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 56.8,
-            "tvl": 72759895.0
+            "apy": 55.3,
+            "tvl": 72775663.0
         },
         "5f229682-5d41-4330-9b50-9bf2d2f1af79": {
             "simbolo": "USDC-CBBTC",
@@ -49,7 +49,7 @@
             "tier": "INFINITO",
             "nivel": 3,
             "apy": 47.5,
-            "tvl": 1603419.0
+            "tvl": 1600363.0
         },
         "ae6e650d-2da1-43ee-b960-2adfdf4dc2b7": {
             "simbolo": "WETH-CBBTC",
@@ -58,9 +58,9 @@
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 22.7,
-            "tvl": 7377955.0
+            "apy": 22.8,
+            "tvl": 7354709.0
         }
     },
-    "ultima_actualizacion": "09/12/2026 10:20:43"
+    "ultima_actualizacion": "09/12/2026 10:25:44"
 }
