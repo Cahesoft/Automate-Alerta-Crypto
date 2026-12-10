@@ -471,6 +471,16 @@
             "fecha_inicio": "10/12/2026",
             "fecha_hora": "10/12/2026 10:59:42",
             "score": 87
+        },
+        "ALGOUSDT": {
+            "ticker": "ALGOUSDT",
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_inicio": 0.096,
+            "precio_alerta": 0.096,
+            "fecha_inicio": "10/12/2026",
+            "fecha_hora": "10/12/2026 12:32:05",
+            "score": 78
         }
     },
     "portafolio_ventas": {}
