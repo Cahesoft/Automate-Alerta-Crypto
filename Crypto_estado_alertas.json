@@ -183,13 +183,13 @@
         },
         "FETUSDT": {
             "ticker": "FETUSDT",
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
             "precio_inicio": 0.1206,
-            "precio_alerta": 0.0847,
+            "precio_alerta": 0.087,
             "fecha_inicio": "03/12/2026",
-            "fecha_hora": "09/12/2026 10:24:52",
-            "score": 79
+            "fecha_hora": "09/12/2026 19:10:53",
+            "score": 89
         },
         "HYPEUSDT": {
             "ticker": "HYPEUSDT",
