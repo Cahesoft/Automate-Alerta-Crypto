@@ -47,10 +47,11 @@
         "XRPUSDT": {
             "precio_inicio": 1.3594,
             "fecha_inicio": "11/09/2026",
-            "fecha_hora": "2026-09-17 01:34:44",
-            "score": 95,
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2
+            "fecha_hora": "10/12/2026 09:57:07",
+            "score": 77,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_alerta": 0.8072
         },
         "ADAUSDT": {
             "precio_inicio": 0.2114,
