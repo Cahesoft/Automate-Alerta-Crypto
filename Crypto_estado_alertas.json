@@ -124,13 +124,13 @@
         },
         "XPLUSDT": {
             "ticker": "XPLUSDT",
-            "tipo_oportunidad": "COMPRA_INFINITA",
-            "nivel_prioridad": 3,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
             "precio_inicio": 0.04612,
-            "precio_alerta": 0.03007,
+            "precio_alerta": 0.02279,
             "fecha_inicio": "03/12/2026",
-            "fecha_hora": "05/12/2026 00:29:22",
-            "score": 91
+            "fecha_hora": "11/12/2026 11:25:48",
+            "score": 81
         },
         "STRKUSDT": {
             "ticker": "STRKUSDT",
