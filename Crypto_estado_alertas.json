@@ -511,6 +511,16 @@
             "fecha_inicio": "11/12/2026",
             "fecha_hora": "11/12/2026 04:18:48",
             "score": 89
+        },
+        "BARDUSDT": {
+            "ticker": "BARDUSDT",
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
+            "precio_inicio": 0.0876,
+            "precio_alerta": 0.0876,
+            "fecha_inicio": "11/12/2026",
+            "fecha_hora": "11/12/2026 04:28:52",
+            "score": 88
         }
     },
     "portafolio_ventas": {}
