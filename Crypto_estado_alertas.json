@@ -491,6 +491,16 @@
             "fecha_inicio": "10/12/2026",
             "fecha_hora": "10/12/2026 23:56:53",
             "score": 76
+        },
+        "GRTUSDT": {
+            "ticker": "GRTUSDT",
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_inicio": 0.01427,
+            "precio_alerta": 0.01427,
+            "fecha_inicio": "11/12/2026",
+            "fecha_hora": "11/12/2026 02:35:24",
+            "score": 80
         }
     },
     "portafolio_ventas": {}
