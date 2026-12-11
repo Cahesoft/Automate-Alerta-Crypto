@@ -354,13 +354,13 @@
         },
         "LTCUSDT": {
             "ticker": "LTCUSDT",
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
             "precio_inicio": 33.85,
-            "precio_alerta": 36.06,
+            "precio_alerta": 36.22,
             "fecha_inicio": "04/12/2026",
-            "fecha_hora": "10/12/2026 19:03:23",
-            "score": 77
+            "fecha_hora": "11/12/2026 02:46:41",
+            "score": 87
         },
         "RENDERUSDT": {
             "ticker": "RENDERUSDT",
