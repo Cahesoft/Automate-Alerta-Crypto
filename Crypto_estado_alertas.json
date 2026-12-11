@@ -481,6 +481,16 @@
             "fecha_inicio": "10/12/2026",
             "fecha_hora": "10/12/2026 12:32:05",
             "score": 78
+        },
+        "WLDUSDT": {
+            "ticker": "WLDUSDT",
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_inicio": 0.2026,
+            "precio_alerta": 0.2026,
+            "fecha_inicio": "10/12/2026",
+            "fecha_hora": "10/12/2026 23:56:53",
+            "score": 76
         }
     },
     "portafolio_ventas": {}
