@@ -504,13 +504,13 @@
         },
         "BABYUSDT": {
             "ticker": "BABYUSDT",
-            "tipo_oportunidad": "COMPRA_INFINITA",
-            "nivel_prioridad": 3,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
             "precio_inicio": 0.00673,
-            "precio_alerta": 0.00673,
+            "precio_alerta": 0.00613,
             "fecha_inicio": "11/12/2026",
-            "fecha_hora": "11/12/2026 03:01:43",
-            "score": 98
+            "fecha_hora": "11/12/2026 04:18:48",
+            "score": 89
         }
     },
     "portafolio_ventas": {}
