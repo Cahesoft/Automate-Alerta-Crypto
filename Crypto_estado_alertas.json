@@ -504,13 +504,13 @@
         },
         "BABYUSDT": {
             "ticker": "BABYUSDT",
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
+            "tipo_oportunidad": "COMPRA_INFINITA",
+            "nivel_prioridad": 3,
             "precio_inicio": 0.00673,
-            "precio_alerta": 0.00615,
+            "precio_alerta": 0.00672,
             "fecha_inicio": "11/12/2026",
-            "fecha_hora": "11/12/2026 08:15:48",
-            "score": 89
+            "fecha_hora": "11/12/2026 20:05:28",
+            "score": 98
         },
         "BARDUSDT": {
             "ticker": "BARDUSDT",
