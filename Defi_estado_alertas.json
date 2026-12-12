@@ -1,5 +1,5 @@
 {
-    "ultima_alerta_enviada": "12/12/2026 13:26:18",
+    "ultima_alerta_enviada": "12/12/2026 14:26:34",
     "pools_alertados": {
         "a5c85bc8-eb41-45c0-a520-d18d7529c0d8": {
             "simbolo": "SOL-USDC",
@@ -8,18 +8,8 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 46.5,
-            "tvl": 14258641.0
-        },
-        "ab47588f-831d-489b-9520-095663bbea59": {
-            "simbolo": "SOL-WBTC",
-            "red": "Solana",
-            "dex": "Orca Whirlpools",
-            "accion": "🔮 DEFI INFINITO",
-            "tier": "INFINITO",
-            "nivel": 3,
-            "apy": 45.2,
-            "tvl": 1506753.0
+            "apy": 45.1,
+            "tvl": 14245675.0
         },
         "127a5536-5125-5a21-9f97-a47bca68f1f7": {
             "simbolo": "SOL-USDC",
@@ -28,8 +18,18 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 55.1,
-            "tvl": 2336240.0
+            "apy": 52.2,
+            "tvl": 2330141.0
+        },
+        "48119ee8-2175-5f86-b142-87ad91f4909d": {
+            "simbolo": "SOL-NEAR",
+            "red": "Solana",
+            "dex": "Orca Whirlpools",
+            "accion": "💎 DEFI EXPONENCIAL",
+            "tier": "EXPONENCIAL",
+            "nivel": 2,
+            "apy": 44.2,
+            "tvl": 1188121.0
         },
         "3e9da80c-274d-4f55-8421-7439d4ef429d": {
             "simbolo": "WETH-ARB",
@@ -38,8 +38,8 @@
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 31.3,
-            "tvl": 1547484.0
+            "apy": 32.9,
+            "tvl": 1436720.0
         },
         "54e12c68-2a8c-4277-9aef-af4b78e6c2a4": {
             "simbolo": "WETH-AERO",
@@ -48,8 +48,8 @@
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 22.7,
-            "tvl": 823941.0
+            "apy": 20.2,
+            "tvl": 825933.0
         },
         "2ec84b50-59e5-49e6-ab12-41e99ed32a8c": {
             "simbolo": "WSTETH-WETH",
@@ -58,9 +58,9 @@
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 22.3,
-            "tvl": 617006.0
+            "apy": 22.2,
+            "tvl": 615925.0
         }
     },
-    "ultima_actualizacion": "12/12/2026 14:21:32"
+    "ultima_actualizacion": "12/12/2026 14:26:34"
 }
