@@ -214,13 +214,13 @@
         },
         "XLMUSDT": {
             "ticker": "XLMUSDT",
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
             "precio_inicio": 0.117,
-            "precio_alerta": 0.1229,
+            "precio_alerta": 0.1236,
             "fecha_inicio": "03/12/2026",
-            "fecha_hora": "11/12/2026 12:23:01",
-            "score": 94
+            "fecha_hora": "11/12/2026 19:03:18",
+            "score": 86
         },
         "TRXUSDT": {
             "ticker": "TRXUSDT",
