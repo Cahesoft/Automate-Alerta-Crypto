@@ -224,13 +224,13 @@
         },
         "TRXUSDT": {
             "ticker": "TRXUSDT",
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
             "precio_inicio": 0.2823,
             "precio_alerta": 0.2688,
             "fecha_inicio": "03/12/2026",
-            "fecha_hora": "11/12/2026 21:01:52",
-            "score": 86
+            "fecha_hora": "11/12/2026 21:11:46",
+            "score": 89
         },
         "ONDOUSDT": {
             "ticker": "ONDOUSDT",
@@ -354,13 +354,13 @@
         },
         "LTCUSDT": {
             "ticker": "LTCUSDT",
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
             "precio_inicio": 33.85,
-            "precio_alerta": 36.22,
+            "precio_alerta": 38.25,
             "fecha_inicio": "04/12/2026",
-            "fecha_hora": "11/12/2026 02:46:41",
-            "score": 87
+            "fecha_hora": "11/12/2026 21:11:47",
+            "score": 77
         },
         "RENDERUSDT": {
             "ticker": "RENDERUSDT",
