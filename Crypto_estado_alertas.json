@@ -521,6 +521,16 @@
             "fecha_inicio": "11/12/2026",
             "fecha_hora": "12/12/2026 04:04:56",
             "score": 88
+        },
+        "TIAUSDT": {
+            "ticker": "TIAUSDT",
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_inicio": 0.2336,
+            "precio_alerta": 0.2336,
+            "fecha_inicio": "12/12/2026",
+            "fecha_hora": "12/12/2026 04:09:57",
+            "score": 77
         }
     },
     "portafolio_ventas": {}
