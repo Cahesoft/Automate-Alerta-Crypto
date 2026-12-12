@@ -224,13 +224,13 @@
         },
         "TRXUSDT": {
             "ticker": "TRXUSDT",
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
             "precio_inicio": 0.2823,
-            "precio_alerta": 0.2688,
+            "precio_alerta": 0.269,
             "fecha_inicio": "03/12/2026",
-            "fecha_hora": "11/12/2026 21:11:46",
-            "score": 89
+            "fecha_hora": "11/12/2026 23:46:30",
+            "score": 86
         },
         "ONDOUSDT": {
             "ticker": "ONDOUSDT",
