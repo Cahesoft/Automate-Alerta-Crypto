@@ -1,6 +1,16 @@
 {
-    "ultima_alerta_enviada": "12/12/2026 17:22:50",
+    "ultima_alerta_enviada": "12/12/2026 19:23:37",
     "pools_alertados": {
+        "1b1d0f89-cbb7-50cf-b433-2dba8cd0d2ae": {
+            "simbolo": "JUP-SOL",
+            "red": "Solana",
+            "dex": "Meteora DLMM",
+            "accion": "🔮 DEFI INFINITO",
+            "tier": "INFINITO",
+            "nivel": 3,
+            "apy": 45.2,
+            "tvl": 1370219.0
+        },
         "2311da1c-3d89-43cb-afdb-e19edfc01b1e": {
             "simbolo": "JUP-SOL",
             "red": "Solana",
@@ -8,28 +18,18 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 49.3,
-            "tvl": 514260.0
+            "apy": 68.5,
+            "tvl": 510434.0
         },
-        "127a5536-5125-5a21-9f97-a47bca68f1f7": {
+        "4d901951-dd0f-5a6c-b32f-e16b8cfe9e7c": {
             "simbolo": "SOL-USDC",
-            "red": "Solana",
-            "dex": "Meteora DLMM",
-            "accion": "🔮 DEFI INFINITO",
-            "tier": "INFINITO",
-            "nivel": 3,
-            "apy": 48.0,
-            "tvl": 2320925.0
-        },
-        "1b1d0f89-cbb7-50cf-b433-2dba8cd0d2ae": {
-            "simbolo": "JUP-SOL",
             "red": "Solana",
             "dex": "Meteora DLMM",
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 39.1,
-            "tvl": 1379972.0
+            "apy": 25.5,
+            "tvl": 2149539.0
         },
         "3e9da80c-274d-4f55-8421-7439d4ef429d": {
             "simbolo": "WETH-ARB",
@@ -38,8 +38,8 @@
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 32.3,
-            "tvl": 1438186.0
+            "apy": 29.6,
+            "tvl": 1537373.0
         },
         "b99bcdf5-1350-4269-981e-0e9b5cccb007": {
             "simbolo": "WETH-USDC",
@@ -48,8 +48,8 @@
             "accion": "🟢 DEPOSITAR",
             "tier": "REGULAR",
             "nivel": 1,
-            "apy": 12.5,
-            "tvl": 72108853.0
+            "apy": 12.3,
+            "tvl": 72294990.0
         },
         "d632293f-ebd7-4316-850e-9b5dd4d992f3": {
             "simbolo": "WETH-CBBTC",
@@ -58,9 +58,9 @@
             "accion": "🟢 DEPOSITAR",
             "tier": "REGULAR",
             "nivel": 1,
-            "apy": 9.4,
-            "tvl": 21753303.0
+            "apy": 9.2,
+            "tvl": 21811804.0
         }
     },
-    "ultima_actualizacion": "12/12/2026 19:18:38"
+    "ultima_actualizacion": "12/12/2026 19:23:37"
 }
