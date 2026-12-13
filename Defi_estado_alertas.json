@@ -1,5 +1,5 @@
 {
-    "ultima_alerta_enviada": "12/12/2026 21:24:30",
+    "ultima_alerta_enviada": "12/12/2026 22:24:47",
     "pools_alertados": {
         "2311da1c-3d89-43cb-afdb-e19edfc01b1e": {
             "simbolo": "JUP-SOL",
@@ -8,8 +8,8 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 73.3,
-            "tvl": 510597.0
+            "apy": 69.4,
+            "tvl": 509003.0
         },
         "1b1d0f89-cbb7-50cf-b433-2dba8cd0d2ae": {
             "simbolo": "JUP-SOL",
@@ -18,8 +18,8 @@
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 41.5,
-            "tvl": 1371252.0
+            "apy": 43.9,
+            "tvl": 1363771.0
         },
         "48119ee8-2175-5f86-b142-87ad91f4909d": {
             "simbolo": "SOL-NEAR",
@@ -28,8 +28,8 @@
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 39.3,
-            "tvl": 1176474.0
+            "apy": 40.1,
+            "tvl": 1174517.0
         },
         "3e9da80c-274d-4f55-8421-7439d4ef429d": {
             "simbolo": "WETH-ARB",
@@ -38,8 +38,18 @@
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 29.8,
-            "tvl": 1544568.0
+            "apy": 30.1,
+            "tvl": 1539884.0
+        },
+        "54e12c68-2a8c-4277-9aef-af4b78e6c2a4": {
+            "simbolo": "WETH-AERO",
+            "red": "Base",
+            "dex": "Uniswap V3",
+            "accion": "💎 DEFI EXPONENCIAL",
+            "tier": "EXPONENCIAL",
+            "nivel": 2,
+            "apy": 19.8,
+            "tvl": 828609.0
         },
         "b99bcdf5-1350-4269-981e-0e9b5cccb007": {
             "simbolo": "WETH-USDC",
@@ -48,19 +58,9 @@
             "accion": "🟢 DEPOSITAR",
             "tier": "REGULAR",
             "nivel": 1,
-            "apy": 13.4,
-            "tvl": 72135287.0
-        },
-        "d632293f-ebd7-4316-850e-9b5dd4d992f3": {
-            "simbolo": "WETH-CBBTC",
-            "red": "Base",
-            "dex": "Uniswap V3",
-            "accion": "🟢 DEPOSITAR",
-            "tier": "REGULAR",
-            "nivel": 1,
-            "apy": 8.6,
-            "tvl": 21690800.0
+            "apy": 13.1,
+            "tvl": 72248781.0
         }
     },
-    "ultima_actualizacion": "12/12/2026 22:19:47"
+    "ultima_actualizacion": "12/12/2026 22:24:47"
 }
