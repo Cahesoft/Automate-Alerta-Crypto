@@ -92,11 +92,11 @@
         "AAVEUSDT": {
             "precio_inicio": 122.46,
             "fecha_inicio": "15/09/2026",
-            "fecha_hora": "10/12/2026 09:25:43",
-            "score": 84,
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
-            "precio_alerta": 94.56
+            "fecha_hora": "13/12/2026 22:49:23",
+            "score": 98,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
+            "precio_alerta": 90.91
         },
         "UNIUSDT": {
             "precio_inicio": 6.348,
@@ -194,13 +194,13 @@
         },
         "HYPEUSDT": {
             "ticker": "HYPEUSDT",
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
             "precio_inicio": 65.43,
-            "precio_alerta": 59.24,
+            "precio_alerta": 61.04,
             "fecha_inicio": "03/12/2026",
-            "fecha_hora": "04/12/2026 18:07:00",
-            "score": 78
+            "fecha_hora": "13/12/2026 22:49:24",
+            "score": 88
         },
         "JSTUSDT": {
             "ticker": "JSTUSDT",
@@ -514,13 +514,13 @@
         },
         "BARDUSDT": {
             "ticker": "BARDUSDT",
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
             "precio_inicio": 0.0876,
-            "precio_alerta": 0.0744,
+            "precio_alerta": 0.0747,
             "fecha_inicio": "11/12/2026",
-            "fecha_hora": "13/12/2026 22:27:17",
-            "score": 82
+            "fecha_hora": "13/12/2026 22:49:23",
+            "score": 92
         },
         "TIAUSDT": {
             "ticker": "TIAUSDT",
