@@ -1,5 +1,5 @@
 {
-    "ultima_alerta_enviada": "14/12/2026 05:22:46",
+    "ultima_alerta_enviada": "14/12/2026 07:23:30",
     "pools_alertados": {
         "a5c85bc8-eb41-45c0-a520-d18d7529c0d8": {
             "simbolo": "SOL-USDC",
@@ -8,8 +8,8 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 50.0,
-            "tvl": 14192057.0
+            "apy": 50.7,
+            "tvl": 14171359.0
         },
         "ab47588f-831d-489b-9520-095663bbea59": {
             "simbolo": "SOL-WBTC",
@@ -19,7 +19,7 @@
             "tier": "INFINITO",
             "nivel": 3,
             "apy": 58.9,
-            "tvl": 1471578.0
+            "tvl": 1468184.0
         },
         "4d901951-dd0f-5a6c-b32f-e16b8cfe9e7c": {
             "simbolo": "SOL-USDC",
@@ -28,8 +28,8 @@
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 34.8,
-            "tvl": 2119626.0
+            "apy": 33.7,
+            "tvl": 2115515.0
         },
         "b99bcdf5-1350-4269-981e-0e9b5cccb007": {
             "simbolo": "WETH-USDC",
@@ -38,8 +38,8 @@
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 38.3,
-            "tvl": 73276482.0
+            "apy": 39.6,
+            "tvl": 72359683.0
         },
         "5f229682-5d41-4330-9b50-9bf2d2f1af79": {
             "simbolo": "USDC-CBBTC",
@@ -48,19 +48,19 @@
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 26.5,
-            "tvl": 1664520.0
+            "apy": 24.2,
+            "tvl": 1658107.0
         },
-        "7127db96-afba-4089-8c9d-daa93c116856": {
-            "simbolo": "WBTC-USDC",
+        "af3cd3a9-a9b8-483e-82c6-bf4fceb66584": {
+            "simbolo": "WBTC-USDT",
             "red": "Arbitrum",
             "dex": "Uniswap V3",
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 18.2,
-            "tvl": 3399008.0
+            "apy": 37.2,
+            "tvl": 2113447.0
         }
     },
-    "ultima_actualizacion": "14/12/2026 07:18:30"
+    "ultima_actualizacion": "14/12/2026 07:23:30"
 }
