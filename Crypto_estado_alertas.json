@@ -514,13 +514,13 @@
         },
         "BARDUSDT": {
             "ticker": "BARDUSDT",
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
             "precio_inicio": 0.0876,
-            "precio_alerta": 0.0758,
+            "precio_alerta": 0.075,
             "fecha_inicio": "11/12/2026",
-            "fecha_hora": "13/12/2026 23:08:26",
-            "score": 88
+            "fecha_hora": "14/12/2026 00:15:50",
+            "score": 82
         },
         "TIAUSDT": {
             "ticker": "TIAUSDT",
