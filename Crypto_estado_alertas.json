@@ -3,11 +3,11 @@
         "SOLUSDT": {
             "precio_inicio": 98.76,
             "fecha_inicio": "10/09/2026",
-            "fecha_hora": "07/12/2026 05:53:13",
-            "score": 82,
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
-            "precio_alerta": 62.33
+            "fecha_hora": "13/12/2026 22:44:46",
+            "score": 94,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
+            "precio_alerta": 57.61
         },
         "POLUSDT": {
             "precio_inicio": 0.09205,
@@ -254,13 +254,13 @@
         },
         "BNBUSDT": {
             "ticker": "BNBUSDT",
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
             "precio_inicio": 507.3,
-            "precio_alerta": 507.3,
+            "precio_alerta": 446.92,
             "fecha_inicio": "03/12/2026",
-            "fecha_hora": "03/12/2026 23:51:04",
-            "score": 91
+            "fecha_hora": "13/12/2026 22:44:47",
+            "score": 83
         },
         "HBARUSDT": {
             "ticker": "HBARUSDT",
