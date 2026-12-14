@@ -385,13 +385,13 @@
         },
         "MONUSDT": {
             "ticker": "MONUSDT",
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
             "precio_inicio": 0.007675,
-            "precio_alerta": 0.007547,
+            "precio_alerta": 0.007568,
             "fecha_inicio": "05/12/2026",
-            "fecha_hora": "14/12/2026 10:42:37",
-            "score": 80
+            "fecha_hora": "14/12/2026 10:58:41",
+            "score": 90
         },
         "ENAUSDT": {
             "ticker": "ENAUSDT",
