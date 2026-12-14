@@ -535,13 +535,13 @@
         },
         "EULUSDT": {
             "ticker": "EULUSDT",
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
             "precio_inicio": 0.811,
-            "precio_alerta": 0.741,
+            "precio_alerta": 0.731,
             "fecha_inicio": "13/12/2026",
-            "fecha_hora": "14/12/2026 03:10:21",
-            "score": 93
+            "fecha_hora": "14/12/2026 04:27:48",
+            "score": 83
         }
     },
     "portafolio_ventas": {}
