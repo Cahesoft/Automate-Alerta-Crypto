@@ -1,5 +1,5 @@
 {
-    "ultima_alerta_enviada": "14/12/2026 07:23:30",
+    "ultima_alerta_enviada": "14/12/2026 10:45:34",
     "pools_alertados": {
         "a5c85bc8-eb41-45c0-a520-d18d7529c0d8": {
             "simbolo": "SOL-USDC",
@@ -8,8 +8,8 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 50.7,
-            "tvl": 14171359.0
+            "apy": 52.5,
+            "tvl": 14252966.0
         },
         "ab47588f-831d-489b-9520-095663bbea59": {
             "simbolo": "SOL-WBTC",
@@ -18,18 +18,18 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 58.9,
-            "tvl": 1468184.0
+            "apy": 62.5,
+            "tvl": 1485483.0
         },
-        "4d901951-dd0f-5a6c-b32f-e16b8cfe9e7c": {
+        "127a5536-5125-5a21-9f97-a47bca68f1f7": {
             "simbolo": "SOL-USDC",
             "red": "Solana",
             "dex": "Meteora DLMM",
-            "accion": "💎 DEFI EXPONENCIAL",
-            "tier": "EXPONENCIAL",
-            "nivel": 2,
-            "apy": 33.7,
-            "tvl": 2115515.0
+            "accion": "🔮 DEFI INFINITO",
+            "tier": "INFINITO",
+            "nivel": 3,
+            "apy": 46.8,
+            "tvl": 2427103.0
         },
         "b99bcdf5-1350-4269-981e-0e9b5cccb007": {
             "simbolo": "WETH-USDC",
@@ -38,8 +38,8 @@
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 39.6,
-            "tvl": 72359683.0
+            "apy": 39.0,
+            "tvl": 71722112.0
         },
         "5f229682-5d41-4330-9b50-9bf2d2f1af79": {
             "simbolo": "USDC-CBBTC",
@@ -48,8 +48,8 @@
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 24.2,
-            "tvl": 1658107.0
+            "apy": 23.6,
+            "tvl": 1658324.0
         },
         "af3cd3a9-a9b8-483e-82c6-bf4fceb66584": {
             "simbolo": "WBTC-USDT",
@@ -58,9 +58,9 @@
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 37.2,
-            "tvl": 2113447.0
+            "apy": 37.8,
+            "tvl": 2102700.0
         }
     },
-    "ultima_actualizacion": "14/12/2026 10:04:54"
+    "ultima_actualizacion": "14/12/2026 10:45:34"
 }
