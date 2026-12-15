@@ -305,13 +305,13 @@
         },
         "ASTERUSDT": {
             "ticker": "ASTERUSDT",
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
             "precio_inicio": 0.3749,
-            "precio_alerta": 0.3808,
+            "precio_alerta": 0.3816,
             "fecha_inicio": "04/12/2026",
-            "fecha_hora": "15/12/2026 04:33:34",
-            "score": 87
+            "fecha_hora": "15/12/2026 04:43:33",
+            "score": 95
         },
         "ZROUSDT": {
             "ticker": "ZROUSDT",
