@@ -275,13 +275,13 @@
         },
         "TAOUSDT": {
             "ticker": "TAOUSDT",
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
             "precio_inicio": 164.2,
-            "precio_alerta": 143.7,
+            "precio_alerta": 145.7,
             "fecha_inicio": "04/12/2026",
-            "fecha_hora": "15/12/2026 01:18:43",
-            "score": 82
+            "fecha_hora": "15/12/2026 04:03:33",
+            "score": 98
         },
         "LDOUSDT": {
             "ticker": "LDOUSDT",
@@ -525,12 +525,12 @@
         },
         "TIAUSDT": {
             "ticker": "TIAUSDT",
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
             "precio_inicio": 0.2336,
-            "precio_alerta": 0.2268,
+            "precio_alerta": 0.2274,
             "fecha_inicio": "12/12/2026",
-            "fecha_hora": "15/12/2026 00:31:15",
+            "fecha_hora": "15/12/2026 04:03:37",
             "score": 90
         },
         "EULUSDT": {
