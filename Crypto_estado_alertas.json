@@ -74,11 +74,11 @@
         "OPUSDT": {
             "precio_inicio": 0.1046,
             "fecha_inicio": "14/09/2026",
-            "fecha_hora": "04/12/2026 19:04:54",
-            "score": 90,
-            "tipo_oportunidad": "COMPRA_INFINITA",
-            "nivel_prioridad": 3,
-            "precio_alerta": 0.0612
+            "fecha_hora": "15/12/2026 08:15:16",
+            "score": 92,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_alerta": 0.061
         },
         "ARBUSDT": {
             "precio_inicio": 0.1492,
