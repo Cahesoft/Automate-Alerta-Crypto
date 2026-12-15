@@ -542,6 +542,16 @@
             "fecha_inicio": "13/12/2026",
             "fecha_hora": "14/12/2026 05:25:09",
             "score": 83
+        },
+        "CFGUSDT": {
+            "ticker": "CFGUSDT",
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
+            "precio_inicio": 0.0495,
+            "precio_alerta": 0.0495,
+            "fecha_inicio": "14/12/2026",
+            "fecha_hora": "14/12/2026 22:12:50",
+            "score": 98
         }
     },
     "portafolio_ventas": {}
