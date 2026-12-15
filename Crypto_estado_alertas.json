@@ -195,13 +195,13 @@
         },
         "HYPEUSDT": {
             "ticker": "HYPEUSDT",
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
             "precio_inicio": 65.43,
-            "precio_alerta": 60.37,
+            "precio_alerta": 60.86,
             "fecha_inicio": "03/12/2026",
-            "fecha_hora": "14/12/2026 19:17:43",
-            "score": 78
+            "fecha_hora": "14/12/2026 21:05:17",
+            "score": 88
         },
         "JSTUSDT": {
             "ticker": "JSTUSDT",
