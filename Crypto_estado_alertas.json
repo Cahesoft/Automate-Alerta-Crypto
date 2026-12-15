@@ -552,6 +552,16 @@
             "fecha_inicio": "14/12/2026",
             "fecha_hora": "14/12/2026 22:12:50",
             "score": 98
+        },
+        "BANKUSDT": {
+            "ticker": "BANKUSDT",
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
+            "precio_inicio": 0.0136,
+            "precio_alerta": 0.0136,
+            "fecha_inicio": "15/12/2026",
+            "fecha_hora": "15/12/2026 05:25:55",
+            "score": 98
         }
     },
     "portafolio_ventas": {}
