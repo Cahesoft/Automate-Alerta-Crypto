@@ -101,11 +101,11 @@
         "UNIUSDT": {
             "precio_inicio": 6.348,
             "fecha_inicio": "15/09/2026",
-            "fecha_hora": "14/12/2026 01:33:00",
-            "score": 81,
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
-            "precio_alerta": 4.039
+            "fecha_hora": "15/12/2026 10:07:26",
+            "score": 91,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
+            "precio_alerta": 3.816
         },
         "DOGEUSDT": {
             "precio_inicio": 0.08029,
