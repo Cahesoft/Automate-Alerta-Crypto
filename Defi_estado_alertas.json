@@ -1,5 +1,5 @@
 {
-    "ultima_alerta_enviada": "16/12/2026 00:22:47",
+    "ultima_alerta_enviada": "16/12/2026 01:23:26",
     "pools_alertados": {
         "48119ee8-2175-5f86-b142-87ad91f4909d": {
             "simbolo": "SOL-NEAR",
@@ -8,28 +8,28 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 53.8,
-            "tvl": 1118783.0
+            "apy": 57.0,
+            "tvl": 1108198.0
         },
-        "6dc30ef3-d497-497c-91f3-b4ccb817a8b9": {
-            "simbolo": "SOL-CBBTC",
+        "a5c85bc8-eb41-45c0-a520-d18d7529c0d8": {
+            "simbolo": "SOL-USDC",
             "red": "Solana",
             "dex": "Orca Whirlpools",
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 47.5,
-            "tvl": 3352462.0
+            "apy": 75.4,
+            "tvl": 13832239.0
         },
-        "1b1d0f89-cbb7-50cf-b433-2dba8cd0d2ae": {
-            "simbolo": "JUP-SOL",
+        "4d901951-dd0f-5a6c-b32f-e16b8cfe9e7c": {
+            "simbolo": "SOL-USDC",
             "red": "Solana",
             "dex": "Meteora DLMM",
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 45.4,
-            "tvl": 1279641.0
+            "apy": 66.8,
+            "tvl": 1672834.0
         },
         "b99bcdf5-1350-4269-981e-0e9b5cccb007": {
             "simbolo": "WETH-USDC",
@@ -38,8 +38,8 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 71.8,
-            "tvl": 69238032.0
+            "apy": 68.3,
+            "tvl": 69479883.0
         },
         "5f229682-5d41-4330-9b50-9bf2d2f1af79": {
             "simbolo": "USDC-CBBTC",
@@ -48,8 +48,8 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 56.6,
-            "tvl": 1555507.0
+            "apy": 52.4,
+            "tvl": 1560460.0
         },
         "3e9da80c-274d-4f55-8421-7439d4ef429d": {
             "simbolo": "WETH-ARB",
@@ -58,9 +58,9 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 59.1,
-            "tvl": 1488290.0
+            "apy": 58.3,
+            "tvl": 1478223.0
         }
     },
-    "ultima_actualizacion": "16/12/2026 01:18:22"
+    "ultima_actualizacion": "16/12/2026 01:23:26"
 }
