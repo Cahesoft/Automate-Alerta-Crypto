@@ -565,13 +565,13 @@
         },
         "LINKUSDT": {
             "ticker": "LINKUSDT",
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
             "precio_inicio": 6.942,
-            "precio_alerta": 6.942,
+            "precio_alerta": 7.722,
             "fecha_inicio": "16/12/2026",
-            "fecha_hora": "16/12/2026 06:48:02",
-            "score": 89
+            "fecha_hora": "18/12/2026 09:47:42",
+            "score": 82
         }
     },
     "portafolio_ventas": {}
