@@ -92,11 +92,11 @@
         "AAVEUSDT": {
             "precio_inicio": 122.46,
             "fecha_inicio": "15/09/2026",
-            "fecha_hora": "15/12/2026 07:34:12",
-            "score": 91,
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
-            "precio_alerta": 89.07
+            "fecha_hora": "17/12/2026 19:03:06",
+            "score": 84,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_alerta": 91.92
         },
         "UNIUSDT": {
             "precio_inicio": 6.348,
@@ -395,13 +395,13 @@
         },
         "ENAUSDT": {
             "ticker": "ENAUSDT",
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
             "precio_inicio": 0.0853,
-            "precio_alerta": 0.0984,
+            "precio_alerta": 0.1169,
             "fecha_inicio": "05/12/2026",
-            "fecha_hora": "16/12/2026 05:20:42",
-            "score": 96
+            "fecha_hora": "17/12/2026 19:03:07",
+            "score": 84
         },
         "COMPUSDT": {
             "ticker": "COMPUSDT",
