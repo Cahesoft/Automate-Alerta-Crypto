@@ -185,23 +185,23 @@
         },
         "FETUSDT": {
             "ticker": "FETUSDT",
-            "tipo_oportunidad": "COMPRA_INFINITA",
-            "nivel_prioridad": 3,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
             "precio_inicio": 0.1206,
-            "precio_alerta": 0.0905,
+            "precio_alerta": 0.0898,
             "fecha_inicio": "03/12/2026",
-            "fecha_hora": "17/12/2026 17:25:41",
-            "score": 90
+            "fecha_hora": "18/12/2026 03:32:54",
+            "score": 80
         },
         "HYPEUSDT": {
             "ticker": "HYPEUSDT",
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
             "precio_inicio": 65.43,
-            "precio_alerta": 61.01,
+            "precio_alerta": 63.15,
             "fecha_inicio": "03/12/2026",
-            "fecha_hora": "14/12/2026 21:26:37",
-            "score": 88
+            "fecha_hora": "18/12/2026 03:32:53",
+            "score": 81
         },
         "JSTUSDT": {
             "ticker": "JSTUSDT",
