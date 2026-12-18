@@ -245,13 +245,13 @@
         },
         "ICPUSDT": {
             "ticker": "ICPUSDT",
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
             "precio_inicio": 1.868,
-            "precio_alerta": 1.868,
+            "precio_alerta": 1.459,
             "fecha_inicio": "03/12/2026",
-            "fecha_hora": "03/12/2026 21:31:21",
-            "score": 90
+            "fecha_hora": "17/12/2026 21:37:49",
+            "score": 82
         },
         "BNBUSDT": {
             "ticker": "BNBUSDT",
