@@ -572,6 +572,16 @@
             "fecha_inicio": "16/12/2026",
             "fecha_hora": "18/12/2026 09:47:42",
             "score": 82
+        },
+        "SKYUSDT": {
+            "ticker": "SKYUSDT",
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_inicio": 0.04694,
+            "precio_alerta": 0.04694,
+            "fecha_inicio": "18/12/2026",
+            "fecha_hora": "18/12/2026 12:11:10",
+            "score": 84
         }
     },
     "portafolio_ventas": {}
