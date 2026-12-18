@@ -485,13 +485,13 @@
         },
         "WLDUSDT": {
             "ticker": "WLDUSDT",
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
             "precio_inicio": 0.2026,
-            "precio_alerta": 0.1886,
+            "precio_alerta": 0.2275,
             "fecha_inicio": "10/12/2026",
-            "fecha_hora": "16/12/2026 08:52:33",
-            "score": 86
+            "fecha_hora": "17/12/2026 21:52:49",
+            "score": 83
         },
         "GRTUSDT": {
             "ticker": "GRTUSDT",
