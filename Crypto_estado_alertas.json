@@ -582,6 +582,16 @@
             "fecha_inicio": "18/12/2026",
             "fecha_hora": "18/12/2026 12:11:10",
             "score": 84
+        },
+        "LISTAUSDT": {
+            "ticker": "LISTAUSDT",
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_inicio": 0.1067,
+            "precio_alerta": 0.1067,
+            "fecha_inicio": "18/12/2026",
+            "fecha_hora": "18/12/2026 20:28:29",
+            "score": 94
         }
     },
     "portafolio_ventas": {}
