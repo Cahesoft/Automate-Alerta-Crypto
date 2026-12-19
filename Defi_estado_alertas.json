@@ -1,5 +1,5 @@
 {
-    "ultima_alerta_enviada": "19/12/2026 09:22:52",
+    "ultima_alerta_enviada": "19/12/2026 11:23:33",
     "pools_alertados": {
         "48119ee8-2175-5f86-b142-87ad91f4909d": {
             "simbolo": "SOL-NEAR",
@@ -8,18 +8,8 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 50.3,
-            "tvl": 1143052.0
-        },
-        "6dc30ef3-d497-497c-91f3-b4ccb817a8b9": {
-            "simbolo": "SOL-CBBTC",
-            "red": "Solana",
-            "dex": "Orca Whirlpools",
-            "accion": "🔮 DEFI INFINITO",
-            "tier": "INFINITO",
-            "nivel": 3,
-            "apy": 45.2,
-            "tvl": 3602751.0
+            "apy": 58.2,
+            "tvl": 1132197.0
         },
         "a5c85bc8-eb41-45c0-a520-d18d7529c0d8": {
             "simbolo": "SOL-USDC",
@@ -28,8 +18,18 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 86.2,
-            "tvl": 15029583.0
+            "apy": 78.4,
+            "tvl": 15099483.0
+        },
+        "4d901951-dd0f-5a6c-b32f-e16b8cfe9e7c": {
+            "simbolo": "SOL-USDC",
+            "red": "Solana",
+            "dex": "Meteora DLMM",
+            "accion": "🔮 DEFI INFINITO",
+            "tier": "INFINITO",
+            "nivel": 3,
+            "apy": 55.9,
+            "tvl": 1770577.0
         },
         "b99bcdf5-1350-4269-981e-0e9b5cccb007": {
             "simbolo": "WETH-USDC",
@@ -38,18 +38,8 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 104.3,
-            "tvl": 71383225.0
-        },
-        "8b3cadb9-b9f1-4539-998c-18c02e9e65a0": {
-            "simbolo": "WETH-USDC",
-            "red": "Base",
-            "dex": "Uniswap V3",
-            "accion": "🔮 DEFI INFINITO",
-            "tier": "INFINITO",
-            "nivel": 3,
-            "apy": 46.4,
-            "tvl": 4721924.0
+            "apy": 84.7,
+            "tvl": 71386270.0
         },
         "ae6e650d-2da1-43ee-b960-2adfdf4dc2b7": {
             "simbolo": "WETH-CBBTC",
@@ -58,9 +48,19 @@
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 39.1,
-            "tvl": 6702536.0
+            "apy": 35.5,
+            "tvl": 6739706.0
+        },
+        "a14bd201-764c-40a5-86b8-2928b2461232": {
+            "simbolo": "WETH-USDC",
+            "red": "Arbitrum",
+            "dex": "Uniswap V3",
+            "accion": "💎 DEFI EXPONENCIAL",
+            "tier": "EXPONENCIAL",
+            "nivel": 2,
+            "apy": 18.9,
+            "tvl": 19396846.0
         }
     },
-    "ultima_actualizacion": "19/12/2026 11:18:34"
+    "ultima_actualizacion": "19/12/2026 11:23:33"
 }
