@@ -265,13 +265,13 @@
         },
         "HBARUSDT": {
             "ticker": "HBARUSDT",
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
             "precio_inicio": 0.04735,
-            "precio_alerta": 0.04735,
+            "precio_alerta": 0.04826,
             "fecha_inicio": "04/12/2026",
-            "fecha_hora": "04/12/2026 11:36:24",
-            "score": 90
+            "fecha_hora": "19/12/2026 15:00:35",
+            "score": 95
         },
         "TAOUSDT": {
             "ticker": "TAOUSDT",
