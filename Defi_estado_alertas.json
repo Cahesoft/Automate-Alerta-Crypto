@@ -1,5 +1,5 @@
 {
-    "ultima_alerta_enviada": "20/12/2026 08:26:49",
+    "ultima_alerta_enviada": "20/12/2026 10:22:35",
     "pools_alertados": {
         "127a5536-5125-5a21-9f97-a47bca68f1f7": {
             "simbolo": "SOL-USDC",
@@ -8,8 +8,8 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 50.1,
-            "tvl": 2288207.0
+            "apy": 70.0,
+            "tvl": 2293034.0
         },
         "4d901951-dd0f-5a6c-b32f-e16b8cfe9e7c": {
             "simbolo": "SOL-USDC",
@@ -18,49 +18,49 @@
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 31.0,
-            "tvl": 1757318.0
+            "apy": 41.3,
+            "tvl": 1763312.0
         },
-        "2651188f-6b05-473e-9cfb-977a4ad094ba": {
-            "simbolo": "CBBTC-USDC",
+        "34f93cdc-bafd-599e-a8a7-7a0dcfef332a": {
+            "simbolo": "SOL-USDC",
             "red": "Solana",
-            "dex": "Orca Whirlpools",
+            "dex": "Meteora DLMM",
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 19.9,
-            "tvl": 2931882.0
+            "apy": 25.9,
+            "tvl": 1287937.0
         },
         "b99bcdf5-1350-4269-981e-0e9b5cccb007": {
             "simbolo": "WETH-USDC",
             "red": "Base",
             "dex": "Uniswap V3",
-            "accion": "💎 DEFI EXPONENCIAL",
-            "tier": "EXPONENCIAL",
-            "nivel": 2,
-            "apy": 33.2,
-            "tvl": 71244072.0
+            "accion": "🔮 DEFI INFINITO",
+            "tier": "INFINITO",
+            "nivel": 3,
+            "apy": 48.6,
+            "tvl": 71051178.0
         },
-        "d632293f-ebd7-4316-850e-9b5dd4d992f3": {
-            "simbolo": "WETH-CBBTC",
+        "5f229682-5d41-4330-9b50-9bf2d2f1af79": {
+            "simbolo": "USDC-CBBTC",
             "red": "Base",
             "dex": "Uniswap V3",
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 20.1,
-            "tvl": 22226935.0
+            "apy": 24.5,
+            "tvl": 1705679.0
         },
-        "3e9da80c-274d-4f55-8421-7439d4ef429d": {
-            "simbolo": "WETH-ARB",
-            "red": "Arbitrum",
+        "9c3c95ef-5e04-4c75-b7ec-6a59a9ea904b": {
+            "simbolo": "USDC-CBBTC",
+            "red": "Base",
             "dex": "Uniswap V3",
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 37.7,
-            "tvl": 1691146.0
+            "apy": 20.5,
+            "tvl": 4430228.0
         }
     },
-    "ultima_actualizacion": "20/12/2026 10:17:34"
+    "ultima_actualizacion": "20/12/2026 10:22:35"
 }
