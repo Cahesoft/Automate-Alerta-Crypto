@@ -593,6 +593,16 @@
             "fecha_inicio": "18/12/2026",
             "fecha_hora": "19/12/2026 23:03:28",
             "score": 98
+        },
+        "EIGENUSDT": {
+            "ticker": "EIGENUSDT",
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_inicio": 0.0842,
+            "precio_alerta": 0.0842,
+            "fecha_inicio": "20/12/2026",
+            "fecha_hora": "20/12/2026 11:18:50",
+            "score": 83
         }
     },
     "portafolio_ventas": {}
