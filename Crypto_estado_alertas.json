@@ -83,11 +83,11 @@
         "ARBUSDT": {
             "precio_inicio": 0.1492,
             "fecha_inicio": "15/09/2026",
-            "fecha_hora": "19/12/2026 13:23:09",
-            "score": 94,
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
-            "precio_alerta": 0.108
+            "fecha_hora": "20/12/2026 18:46:18",
+            "score": 84,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_alerta": 0.1099
         },
         "AAVEUSDT": {
             "precio_inicio": 122.46,
