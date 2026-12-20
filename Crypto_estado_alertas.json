@@ -585,13 +585,13 @@
         },
         "LISTAUSDT": {
             "ticker": "LISTAUSDT",
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
+            "tipo_oportunidad": "COMPRA_INFINITA",
+            "nivel_prioridad": 3,
             "precio_inicio": 0.1067,
-            "precio_alerta": 0.0978,
+            "precio_alerta": 0.0964,
             "fecha_inicio": "18/12/2026",
-            "fecha_hora": "19/12/2026 21:41:10",
-            "score": 94
+            "fecha_hora": "19/12/2026 23:03:28",
+            "score": 98
         }
     },
     "portafolio_ventas": {}
