@@ -446,13 +446,13 @@
         },
         "KATUSDT": {
             "ticker": "KATUSDT",
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
             "precio_inicio": 0.0028,
-            "precio_alerta": 0.00259,
+            "precio_alerta": 0.00258,
             "fecha_inicio": "09/12/2026",
-            "fecha_hora": "21/12/2026 13:53:51",
-            "score": 83
+            "fecha_hora": "21/12/2026 13:58:52",
+            "score": 93
         },
         "AEROUSDT": {
             "ticker": "AEROUSDT",
