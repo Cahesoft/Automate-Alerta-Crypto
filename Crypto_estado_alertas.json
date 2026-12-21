@@ -603,6 +603,16 @@
             "fecha_inicio": "20/12/2026",
             "fecha_hora": "20/12/2026 11:18:50",
             "score": 83
+        },
+        "HUMAUSDT": {
+            "ticker": "HUMAUSDT",
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
+            "precio_inicio": 0.00538,
+            "precio_alerta": 0.00538,
+            "fecha_inicio": "21/12/2026",
+            "fecha_hora": "21/12/2026 10:11:40",
+            "score": 95
         }
     },
     "portafolio_ventas": {}
