@@ -236,13 +236,13 @@
         },
         "ONDOUSDT": {
             "ticker": "ONDOUSDT",
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
             "precio_inicio": 0.2678,
-            "precio_alerta": 0.1553,
+            "precio_alerta": 0.1563,
             "fecha_inicio": "03/12/2026",
-            "fecha_hora": "22/12/2026 16:36:26",
-            "score": 87
+            "fecha_hora": "22/12/2026 16:46:25",
+            "score": 91
         },
         "ICPUSDT": {
             "ticker": "ICPUSDT",
