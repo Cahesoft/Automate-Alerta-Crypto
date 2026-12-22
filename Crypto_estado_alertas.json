@@ -136,13 +136,13 @@
         },
         "STRKUSDT": {
             "ticker": "STRKUSDT",
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
             "precio_inicio": 0.03637,
-            "precio_alerta": 0.04916,
+            "precio_alerta": 0.05429,
             "fecha_inicio": "03/12/2026",
-            "fecha_hora": "22/12/2026 00:14:46",
-            "score": 78
+            "fecha_hora": "22/12/2026 16:20:13",
+            "score": 93
         },
         "PENDLEUSDT": {
             "ticker": "PENDLEUSDT",
