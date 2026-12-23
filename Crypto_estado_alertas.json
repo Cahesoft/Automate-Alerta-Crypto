@@ -3,11 +3,11 @@
         "SOLUSDT": {
             "precio_inicio": 98.76,
             "fecha_inicio": "10/09/2026",
-            "fecha_hora": "22/12/2026 16:51:23",
-            "score": 85,
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
-            "precio_alerta": 60.92
+            "fecha_hora": "22/12/2026 20:33:15",
+            "score": 98,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_alerta": 59.01
         },
         "POLUSDT": {
             "precio_inicio": 0.09205,
@@ -236,12 +236,12 @@
         },
         "ONDOUSDT": {
             "ticker": "ONDOUSDT",
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
             "precio_inicio": 0.2678,
-            "precio_alerta": 0.1606,
+            "precio_alerta": 0.1549,
             "fecha_inicio": "03/12/2026",
-            "fecha_hora": "22/12/2026 17:48:53",
+            "fecha_hora": "22/12/2026 20:33:19",
             "score": 91
         },
         "ICPUSDT": {
@@ -566,12 +566,12 @@
         },
         "LINKUSDT": {
             "ticker": "LINKUSDT",
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
             "precio_inicio": 6.942,
-            "precio_alerta": 7.826,
+            "precio_alerta": 7.742,
             "fecha_inicio": "16/12/2026",
-            "fecha_hora": "18/12/2026 17:48:53",
+            "fecha_hora": "22/12/2026 20:33:17",
             "score": 92
         },
         "SKYUSDT": {
@@ -613,6 +613,16 @@
             "fecha_inicio": "21/12/2026",
             "fecha_hora": "21/12/2026 10:11:40",
             "score": 95
+        },
+        "MKRUSDT": {
+            "ticker": "MKRUSDT",
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_inicio": 1750.0,
+            "precio_alerta": 1750.0,
+            "fecha_inicio": "22/12/2026",
+            "fecha_hora": "22/12/2026 20:33:16",
+            "score": 92
         }
     },
     "portafolio_ventas": {}
