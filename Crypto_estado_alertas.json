@@ -3,11 +3,11 @@
         "SOLUSDT": {
             "precio_inicio": 98.76,
             "fecha_inicio": "10/09/2026",
-            "fecha_hora": "22/12/2026 20:33:15",
+            "fecha_hora": "22/12/2026 21:13:06",
             "score": 98,
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
-            "precio_alerta": 59.01
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
+            "precio_alerta": 58.34
         },
         "POLUSDT": {
             "precio_inicio": 0.09205,
