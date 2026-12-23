@@ -118,11 +118,11 @@
         "SUIUSDT": {
             "precio_inicio": 0.9812,
             "fecha_inicio": "17/10/2026",
-            "fecha_hora": "20/12/2026 03:25:18",
-            "score": 80,
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
-            "precio_alerta": 0.5951
+            "fecha_hora": "23/12/2026 15:44:21",
+            "score": 94,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
+            "precio_alerta": 0.5734
         },
         "XPLUSDT": {
             "ticker": "XPLUSDT",
