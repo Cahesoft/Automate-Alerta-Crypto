@@ -47,11 +47,11 @@
         "XRPUSDT": {
             "precio_inicio": 1.3594,
             "fecha_inicio": "11/09/2026",
-            "fecha_hora": "10/12/2026 09:57:07",
-            "score": 77,
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
-            "precio_alerta": 0.8072
+            "fecha_hora": "22/12/2026 19:11:06",
+            "score": 94,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
+            "precio_alerta": 0.778
         },
         "ADAUSDT": {
             "precio_inicio": 0.2114,
@@ -156,13 +156,13 @@
         },
         "INJUSDT": {
             "ticker": "INJUSDT",
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
             "precio_inicio": 6.176,
-            "precio_alerta": 5.159,
+            "precio_alerta": 5.038,
             "fecha_inicio": "03/12/2026",
-            "fecha_hora": "20/12/2026 08:24:16",
-            "score": 84
+            "fecha_hora": "22/12/2026 19:11:05",
+            "score": 96
         },
         "NEARUSDT": {
             "ticker": "NEARUSDT",
