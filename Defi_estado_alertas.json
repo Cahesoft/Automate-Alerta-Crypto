@@ -1,5 +1,5 @@
 {
-    "ultima_alerta_enviada": "23/12/2026 18:22:17",
+    "ultima_alerta_enviada": "23/12/2026 19:42:56",
     "pools_alertados": {
         "a5c85bc8-eb41-45c0-a520-d18d7529c0d8": {
             "simbolo": "SOL-USDC",
@@ -8,8 +8,8 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 78.9,
-            "tvl": 15090942.0
+            "apy": 72.5,
+            "tvl": 15061486.0
         },
         "4d901951-dd0f-5a6c-b32f-e16b8cfe9e7c": {
             "simbolo": "SOL-USDC",
@@ -18,18 +18,18 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 67.8,
-            "tvl": 1959190.0
+            "apy": 57.8,
+            "tvl": 1959462.0
         },
-        "2651188f-6b05-473e-9cfb-977a4ad094ba": {
-            "simbolo": "CBBTC-USDC",
+        "ab47588f-831d-489b-9520-095663bbea59": {
+            "simbolo": "SOL-WBTC",
             "red": "Solana",
             "dex": "Orca Whirlpools",
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 86.4,
-            "tvl": 3886848.0
+            "apy": 46.0,
+            "tvl": 1881462.0
         },
         "b99bcdf5-1350-4269-981e-0e9b5cccb007": {
             "simbolo": "WETH-USDC",
@@ -38,8 +38,8 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 66.8,
-            "tvl": 71603536.0
+            "apy": 57.3,
+            "tvl": 71543882.0
         },
         "3e9da80c-274d-4f55-8421-7439d4ef429d": {
             "simbolo": "WETH-ARB",
@@ -48,8 +48,8 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 61.7,
-            "tvl": 1169131.0
+            "apy": 57.1,
+            "tvl": 1172130.0
         },
         "5f229682-5d41-4330-9b50-9bf2d2f1af79": {
             "simbolo": "USDC-CBBTC",
@@ -58,9 +58,9 @@
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 43.6,
-            "tvl": 1710281.0
+            "apy": 34.1,
+            "tvl": 1711204.0
         }
     },
-    "ultima_actualizacion": "23/12/2026 19:02:16"
+    "ultima_actualizacion": "23/12/2026 19:42:56"
 }
