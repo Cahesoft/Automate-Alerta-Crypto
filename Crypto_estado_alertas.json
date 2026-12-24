@@ -156,13 +156,13 @@
         },
         "INJUSDT": {
             "ticker": "INJUSDT",
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
             "precio_inicio": 6.176,
-            "precio_alerta": 5.303,
+            "precio_alerta": 5.278,
             "fecha_inicio": "03/12/2026",
-            "fecha_hora": "24/12/2026 06:47:42",
-            "score": 92
+            "fecha_hora": "24/12/2026 08:08:39",
+            "score": 84
         },
         "NEARUSDT": {
             "ticker": "NEARUSDT",
