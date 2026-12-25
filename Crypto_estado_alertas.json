@@ -256,13 +256,13 @@
         },
         "BNBUSDT": {
             "ticker": "BNBUSDT",
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
             "precio_inicio": 507.3,
-            "precio_alerta": 430.74,
+            "precio_alerta": 464.8,
             "fecha_inicio": "03/12/2026",
-            "fecha_hora": "15/12/2026 20:30:53",
-            "score": 98
+            "fecha_hora": "25/12/2026 10:11:40",
+            "score": 76
         },
         "HBARUSDT": {
             "ticker": "HBARUSDT",
