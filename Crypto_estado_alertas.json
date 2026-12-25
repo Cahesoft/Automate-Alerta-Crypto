@@ -29,11 +29,11 @@
         "BTCUSDT": {
             "precio_inicio": 77169.42,
             "fecha_inicio": "11/09/2026",
-            "fecha_hora": "25/12/2026 02:49:40",
-            "score": 91,
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
-            "precio_alerta": 49648.82
+            "fecha_hora": "25/12/2026 10:26:39",
+            "score": 81,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_alerta": 49389.55
         },
         "ETHUSDT": {
             "precio_inicio": 2465.35,
