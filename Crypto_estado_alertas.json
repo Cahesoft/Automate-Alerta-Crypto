@@ -623,6 +623,16 @@
             "fecha_inicio": "22/12/2026",
             "fecha_hora": "22/12/2026 20:33:16",
             "score": 92
+        },
+        "ORCAUSDT": {
+            "ticker": "ORCAUSDT",
+            "tipo_oportunidad": "COMPRA_INFINITA",
+            "nivel_prioridad": 3,
+            "precio_inicio": 1.113,
+            "precio_alerta": 1.113,
+            "fecha_inicio": "26/12/2026",
+            "fecha_hora": "26/12/2026 04:04:20",
+            "score": 94
         }
     },
     "portafolio_ventas": {}
