@@ -626,13 +626,13 @@
         },
         "ORCAUSDT": {
             "ticker": "ORCAUSDT",
-            "tipo_oportunidad": "COMPRA_INFINITA",
-            "nivel_prioridad": 3,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
             "precio_inicio": 1.113,
-            "precio_alerta": 1.1,
+            "precio_alerta": 1.093,
             "fecha_inicio": "26/12/2026",
-            "fecha_hora": "26/12/2026 05:15:15",
-            "score": 94
+            "fecha_hora": "26/12/2026 05:20:14",
+            "score": 86
         }
     },
     "portafolio_ventas": {}
