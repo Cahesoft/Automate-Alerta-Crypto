@@ -1,5 +1,5 @@
 {
-    "ultima_alerta_enviada": "26/12/2026 05:25:49",
+    "ultima_alerta_enviada": "26/12/2026 07:26:39",
     "pools_alertados": {
         "4d901951-dd0f-5a6c-b32f-e16b8cfe9e7c": {
             "simbolo": "SOL-USDC",
@@ -8,8 +8,8 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 57.1,
-            "tvl": 1977012.0
+            "apy": 53.0,
+            "tvl": 1983047.0
         },
         "2651188f-6b05-473e-9cfb-977a4ad094ba": {
             "simbolo": "CBBTC-USDC",
@@ -18,8 +18,8 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 126.9,
-            "tvl": 3230972.0
+            "apy": 113.3,
+            "tvl": 3239040.0
         },
         "127a5536-5125-5a21-9f97-a47bca68f1f7": {
             "simbolo": "SOL-USDC",
@@ -28,8 +28,8 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 58.8,
-            "tvl": 2288446.0
+            "apy": 53.3,
+            "tvl": 2291595.0
         },
         "b99bcdf5-1350-4269-981e-0e9b5cccb007": {
             "simbolo": "WETH-USDC",
@@ -38,18 +38,8 @@
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 40.9,
-            "tvl": 72011890.0
-        },
-        "d632293f-ebd7-4316-850e-9b5dd4d992f3": {
-            "simbolo": "WETH-CBBTC",
-            "red": "Base",
-            "dex": "Uniswap V3",
-            "accion": "💎 DEFI EXPONENCIAL",
-            "tier": "EXPONENCIAL",
-            "nivel": 2,
-            "apy": 20.5,
-            "tvl": 26372202.0
+            "apy": 38.4,
+            "tvl": 72237227.0
         },
         "5f229682-5d41-4330-9b50-9bf2d2f1af79": {
             "simbolo": "USDC-CBBTC",
@@ -58,9 +48,19 @@
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 40.5,
-            "tvl": 1813460.0
+            "apy": 40.3,
+            "tvl": 1818611.0
+        },
+        "a0118964-bfff-55a8-9646-cf56c5d9dfb5": {
+            "simbolo": "CRV-CBBTC",
+            "red": "Base",
+            "dex": "Uniswap V3",
+            "accion": "💎 DEFI EXPONENCIAL",
+            "tier": "EXPONENCIAL",
+            "nivel": 2,
+            "apy": 39.3,
+            "tvl": 1009498.0
         }
     },
-    "ultima_actualizacion": "26/12/2026 07:21:37"
+    "ultima_actualizacion": "26/12/2026 07:26:39"
 }
