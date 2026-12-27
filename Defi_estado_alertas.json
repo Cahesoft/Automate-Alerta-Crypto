@@ -1,16 +1,6 @@
 {
-    "ultima_alerta_enviada": "26/12/2026 18:51:29",
+    "ultima_alerta_enviada": "26/12/2026 21:22:27",
     "pools_alertados": {
-        "2651188f-6b05-473e-9cfb-977a4ad094ba": {
-            "simbolo": "CBBTC-USDC",
-            "red": "Solana",
-            "dex": "Orca Whirlpools",
-            "accion": "🔮 DEFI INFINITO",
-            "tier": "INFINITO",
-            "nivel": 3,
-            "apy": 60.5,
-            "tvl": 3268691.0
-        },
         "4d901951-dd0f-5a6c-b32f-e16b8cfe9e7c": {
             "simbolo": "SOL-USDC",
             "red": "Solana",
@@ -18,8 +8,8 @@
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 31.8,
-            "tvl": 1977661.0
+            "apy": 22.8,
+            "tvl": 2174018.0
         },
         "ab47588f-831d-489b-9520-095663bbea59": {
             "simbolo": "SOL-WBTC",
@@ -28,8 +18,18 @@
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 22.2,
-            "tvl": 1917688.0
+            "apy": 21.3,
+            "tvl": 1905873.0
+        },
+        "1bc7d88d-6694-5398-ad36-6725efe35676": {
+            "simbolo": "CBBTC-USDC",
+            "red": "Solana",
+            "dex": "Meteora DLMM",
+            "accion": "💎 DEFI EXPONENCIAL",
+            "tier": "EXPONENCIAL",
+            "nivel": 2,
+            "apy": 18.9,
+            "tvl": 1249816.0
         },
         "475d7ab5-a4b8-4400-ad1c-94ef9e8bdfe3": {
             "simbolo": "WETH-CBETH",
@@ -38,8 +38,8 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 416.6,
-            "tvl": 627443.0
+            "apy": 416.7,
+            "tvl": 629592.0
         },
         "b99bcdf5-1350-4269-981e-0e9b5cccb007": {
             "simbolo": "WETH-USDC",
@@ -48,8 +48,8 @@
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 27.6,
-            "tvl": 72229881.0
+            "apy": 22.8,
+            "tvl": 72354159.0
         },
         "a0118964-bfff-55a8-9646-cf56c5d9dfb5": {
             "simbolo": "CRV-CBBTC",
@@ -58,9 +58,9 @@
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 44.1,
-            "tvl": 1009190.0
+            "apy": 42.2,
+            "tvl": 1006545.0
         }
     },
-    "ultima_actualizacion": "26/12/2026 21:17:26"
+    "ultima_actualizacion": "26/12/2026 21:22:27"
 }
