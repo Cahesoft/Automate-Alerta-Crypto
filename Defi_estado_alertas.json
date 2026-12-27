@@ -1,15 +1,15 @@
 {
-    "ultima_alerta_enviada": "27/12/2026 00:23:39",
+    "ultima_alerta_enviada": "27/12/2026 01:23:51",
     "pools_alertados": {
-        "127a5536-5125-5a21-9f97-a47bca68f1f7": {
-            "simbolo": "SOL-USDC",
+        "2651188f-6b05-473e-9cfb-977a4ad094ba": {
+            "simbolo": "CBBTC-USDC",
             "red": "Solana",
-            "dex": "Meteora DLMM",
+            "dex": "Orca Whirlpools",
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 19.7,
-            "tvl": 2302153.0
+            "apy": 21.1,
+            "tvl": 3225809.0
         },
         "ab47588f-831d-489b-9520-095663bbea59": {
             "simbolo": "SOL-WBTC",
@@ -18,18 +18,18 @@
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 19.6,
-            "tvl": 1910762.0
+            "apy": 19.4,
+            "tvl": 1911464.0
         },
-        "a5c85bc8-eb41-45c0-a520-d18d7529c0d8": {
+        "127a5536-5125-5a21-9f97-a47bca68f1f7": {
             "simbolo": "SOL-USDC",
             "red": "Solana",
-            "dex": "Orca Whirlpools",
+            "dex": "Meteora DLMM",
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 25.5,
-            "tvl": 15431944.0
+            "apy": 19.0,
+            "tvl": 2304290.0
         },
         "475d7ab5-a4b8-4400-ad1c-94ef9e8bdfe3": {
             "simbolo": "WETH-CBETH",
@@ -39,7 +39,7 @@
             "tier": "INFINITO",
             "nivel": 3,
             "apy": 430.3,
-            "tvl": 591068.0
+            "tvl": 590461.0
         },
         "a0118964-bfff-55a8-9646-cf56c5d9dfb5": {
             "simbolo": "CRV-CBBTC",
@@ -48,8 +48,8 @@
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 39.5,
-            "tvl": 1008747.0
+            "apy": 39.2,
+            "tvl": 1007857.0
         },
         "b99bcdf5-1350-4269-981e-0e9b5cccb007": {
             "simbolo": "WETH-USDC",
@@ -58,9 +58,9 @@
             "accion": "🟢 DEPOSITAR",
             "tier": "REGULAR",
             "nivel": 1,
-            "apy": 17.3,
-            "tvl": 72339414.0
+            "apy": 16.1,
+            "tvl": 72313130.0
         }
     },
-    "ultima_actualizacion": "27/12/2026 01:18:50"
+    "ultima_actualizacion": "27/12/2026 01:23:51"
 }
