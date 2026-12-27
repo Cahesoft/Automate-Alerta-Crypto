@@ -1,5 +1,5 @@
 {
-    "ultima_alerta_enviada": "27/12/2026 08:26:59",
+    "ultima_alerta_enviada": "27/12/2026 10:22:54",
     "pools_alertados": {
         "ab47588f-831d-489b-9520-095663bbea59": {
             "simbolo": "SOL-WBTC",
@@ -8,8 +8,8 @@
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 20.0,
-            "tvl": 1953117.0
+            "apy": 23.1,
+            "tvl": 1929662.0
         },
         "4d901951-dd0f-5a6c-b32f-e16b8cfe9e7c": {
             "simbolo": "SOL-USDC",
@@ -18,8 +18,8 @@
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 18.4,
-            "tvl": 2188232.0
+            "apy": 21.4,
+            "tvl": 2238486.0
         },
         "a5c85bc8-eb41-45c0-a520-d18d7529c0d8": {
             "simbolo": "SOL-USDC",
@@ -28,8 +28,8 @@
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 24.1,
-            "tvl": 15616018.0
+            "apy": 27.3,
+            "tvl": 15532117.0
         },
         "475d7ab5-a4b8-4400-ad1c-94ef9e8bdfe3": {
             "simbolo": "WETH-CBETH",
@@ -39,7 +39,17 @@
             "tier": "INFINITO",
             "nivel": 3,
             "apy": 342.5,
-            "tvl": 637370.0
+            "tvl": 629535.0
+        },
+        "b99bcdf5-1350-4269-981e-0e9b5cccb007": {
+            "simbolo": "WETH-USDC",
+            "red": "Base",
+            "dex": "Uniswap V3",
+            "accion": "💎 DEFI EXPONENCIAL",
+            "tier": "EXPONENCIAL",
+            "nivel": 2,
+            "apy": 23.7,
+            "tvl": 72586388.0
         },
         "a0118964-bfff-55a8-9646-cf56c5d9dfb5": {
             "simbolo": "CRV-CBBTC",
@@ -48,19 +58,9 @@
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 27.5,
-            "tvl": 1017918.0
-        },
-        "db20b699-ec66-433f-a9de-71e1e2c8ede2": {
-            "simbolo": "WETH-UNI",
-            "red": "Base",
-            "dex": "Uniswap V3",
-            "accion": "💎 DEFI EXPONENCIAL",
-            "tier": "EXPONENCIAL",
-            "nivel": 2,
-            "apy": 48.7,
-            "tvl": 420920.0
+            "apy": 22.7,
+            "tvl": 1007508.0
         }
     },
-    "ultima_actualizacion": "27/12/2026 10:17:54"
+    "ultima_actualizacion": "27/12/2026 10:22:54"
 }
