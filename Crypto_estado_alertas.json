@@ -276,13 +276,13 @@
         },
         "TAOUSDT": {
             "ticker": "TAOUSDT",
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
             "precio_inicio": 164.2,
-            "precio_alerta": 145.7,
+            "precio_alerta": 180.4,
             "fecha_inicio": "04/12/2026",
-            "fecha_hora": "15/12/2026 04:03:33",
-            "score": 98
+            "fecha_hora": "26/12/2026 23:13:50",
+            "score": 80
         },
         "LDOUSDT": {
             "ticker": "LDOUSDT",
