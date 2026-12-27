@@ -1,5 +1,5 @@
 {
-    "ultima_alerta_enviada": "27/12/2026 12:23:40",
+    "ultima_alerta_enviada": "27/12/2026 14:19:21",
     "pools_alertados": {
         "709f121d-d3b4-44da-b3d0-47bc16f5400b": {
             "simbolo": "WSOL-USDC",
@@ -8,8 +8,8 @@
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 19.2,
-            "tvl": 5760227.0
+            "apy": 19.7,
+            "tvl": 5753238.0
         },
         "4d901951-dd0f-5a6c-b32f-e16b8cfe9e7c": {
             "simbolo": "SOL-USDC",
@@ -18,8 +18,8 @@
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 25.3,
-            "tvl": 2257764.0
+            "apy": 26.6,
+            "tvl": 2253586.0
         },
         "ab47588f-831d-489b-9520-095663bbea59": {
             "simbolo": "SOL-WBTC",
@@ -28,8 +28,8 @@
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 25.0,
-            "tvl": 1934836.0
+            "apy": 25.9,
+            "tvl": 1929889.0
         },
         "475d7ab5-a4b8-4400-ad1c-94ef9e8bdfe3": {
             "simbolo": "WETH-CBETH",
@@ -39,7 +39,7 @@
             "tier": "INFINITO",
             "nivel": 3,
             "apy": 342.5,
-            "tvl": 639654.0
+            "tvl": 637456.0
         },
         "b99bcdf5-1350-4269-981e-0e9b5cccb007": {
             "simbolo": "WETH-USDC",
@@ -48,19 +48,19 @@
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 27.4,
-            "tvl": 72958857.0
+            "apy": 27.6,
+            "tvl": 72851440.0
         },
-        "af3cd3a9-a9b8-483e-82c6-bf4fceb66584": {
-            "simbolo": "WBTC-USDT",
-            "red": "Arbitrum",
+        "54e12c68-2a8c-4277-9aef-af4b78e6c2a4": {
+            "simbolo": "WETH-AERO",
+            "red": "Base",
             "dex": "Uniswap V3",
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 20.4,
-            "tvl": 1991713.0
+            "apy": 20.7,
+            "tvl": 880628.0
         }
     },
-    "ultima_actualizacion": "27/12/2026 14:19:03"
+    "ultima_actualizacion": "27/12/2026 14:19:21"
 }
