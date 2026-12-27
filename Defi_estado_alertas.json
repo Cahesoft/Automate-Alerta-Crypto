@@ -1,5 +1,5 @@
 {
-    "ultima_alerta_enviada": "27/12/2026 01:23:51",
+    "ultima_alerta_enviada": "27/12/2026 02:24:31",
     "pools_alertados": {
         "2651188f-6b05-473e-9cfb-977a4ad094ba": {
             "simbolo": "CBBTC-USDC",
@@ -28,8 +28,8 @@
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 19.0,
-            "tvl": 2304290.0
+            "apy": 18.1,
+            "tvl": 2442097.0
         },
         "475d7ab5-a4b8-4400-ad1c-94ef9e8bdfe3": {
             "simbolo": "WETH-CBETH",
@@ -38,8 +38,8 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 430.3,
-            "tvl": 590461.0
+            "apy": 458.8,
+            "tvl": 627702.0
         },
         "a0118964-bfff-55a8-9646-cf56c5d9dfb5": {
             "simbolo": "CRV-CBBTC",
@@ -48,8 +48,8 @@
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 39.2,
-            "tvl": 1007857.0
+            "apy": 38.7,
+            "tvl": 1006119.0
         },
         "b99bcdf5-1350-4269-981e-0e9b5cccb007": {
             "simbolo": "WETH-USDC",
@@ -58,9 +58,9 @@
             "accion": "🟢 DEPOSITAR",
             "tier": "REGULAR",
             "nivel": 1,
-            "apy": 16.1,
-            "tvl": 72313130.0
+            "apy": 16.0,
+            "tvl": 72342769.0
         }
     },
-    "ultima_actualizacion": "27/12/2026 02:19:29"
+    "ultima_actualizacion": "27/12/2026 02:24:31"
 }
