@@ -633,6 +633,16 @@
             "fecha_inicio": "26/12/2026",
             "fecha_hora": "26/12/2026 05:31:29",
             "score": 86
+        },
+        "CETUSUSDT": {
+            "ticker": "CETUSUSDT",
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_inicio": 0.01513,
+            "precio_alerta": 0.01513,
+            "fecha_inicio": "29/12/2026",
+            "fecha_hora": "29/12/2026 19:43:53",
+            "score": 87
         }
     },
     "portafolio_ventas": {}
