@@ -166,13 +166,13 @@
         },
         "NEARUSDT": {
             "ticker": "NEARUSDT",
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
             "precio_inicio": 3.317,
-            "precio_alerta": 2.314,
+            "precio_alerta": 2.344,
             "fecha_inicio": "03/12/2026",
-            "fecha_hora": "29/12/2026 20:03:51",
-            "score": 86
+            "fecha_hora": "29/12/2026 20:29:54",
+            "score": 94
         },
         "CRVUSDT": {
             "ticker": "CRVUSDT",
@@ -316,13 +316,13 @@
         },
         "ZROUSDT": {
             "ticker": "ZROUSDT",
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
             "precio_inicio": 0.768,
-            "precio_alerta": 0.516,
+            "precio_alerta": 0.519,
             "fecha_inicio": "04/12/2026",
-            "fecha_hora": "29/12/2026 19:17:35",
-            "score": 79
+            "fecha_hora": "29/12/2026 20:29:55",
+            "score": 89
         },
         "APTUSDT": {
             "ticker": "APTUSDT",
