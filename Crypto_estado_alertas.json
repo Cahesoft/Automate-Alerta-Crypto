@@ -166,13 +166,13 @@
         },
         "NEARUSDT": {
             "ticker": "NEARUSDT",
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
             "precio_inicio": 3.317,
-            "precio_alerta": 2.333,
+            "precio_alerta": 2.324,
             "fecha_inicio": "03/12/2026",
-            "fecha_hora": "29/12/2026 19:22:33",
-            "score": 94
+            "fecha_hora": "29/12/2026 19:27:33",
+            "score": 86
         },
         "CRVUSDT": {
             "ticker": "CRVUSDT",
