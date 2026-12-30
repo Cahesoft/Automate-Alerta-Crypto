@@ -653,6 +653,16 @@
             "fecha_inicio": "30/12/2026",
             "fecha_hora": "30/12/2026 01:07:00",
             "score": 98
+        },
+        "ZAMAUSDT": {
+            "ticker": "ZAMAUSDT",
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
+            "precio_inicio": 0.03497,
+            "precio_alerta": 0.03497,
+            "fecha_inicio": "30/12/2026",
+            "fecha_hora": "30/12/2026 04:54:32",
+            "score": 90
         }
     },
     "portafolio_ventas": {}
