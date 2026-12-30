@@ -476,13 +476,13 @@
         },
         "ALGOUSDT": {
             "ticker": "ALGOUSDT",
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
             "precio_inicio": 0.096,
-            "precio_alerta": 0.114,
+            "precio_alerta": 0.1144,
             "fecha_inicio": "10/12/2026",
-            "fecha_hora": "29/12/2026 23:04:35",
-            "score": 93
+            "fecha_hora": "29/12/2026 23:24:37",
+            "score": 85
         },
         "WLDUSDT": {
             "ticker": "WLDUSDT",
