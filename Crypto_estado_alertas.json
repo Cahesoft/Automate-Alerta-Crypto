@@ -636,13 +636,13 @@
         },
         "CETUSUSDT": {
             "ticker": "CETUSUSDT",
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
             "precio_inicio": 0.01513,
-            "precio_alerta": 0.01513,
+            "precio_alerta": 0.01418,
             "fecha_inicio": "29/12/2026",
-            "fecha_hora": "29/12/2026 19:43:53",
-            "score": 87
+            "fecha_hora": "30/12/2026 05:25:47",
+            "score": 92
         },
         "YBUSDT": {
             "ticker": "YBUSDT",
