@@ -316,13 +316,13 @@
         },
         "ZROUSDT": {
             "ticker": "ZROUSDT",
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
             "precio_inicio": 0.768,
-            "precio_alerta": 0.768,
+            "precio_alerta": 0.518,
             "fecha_inicio": "04/12/2026",
-            "fecha_hora": "04/12/2026 17:47:06",
-            "score": 75
+            "fecha_hora": "29/12/2026 19:02:33",
+            "score": 89
         },
         "APTUSDT": {
             "ticker": "APTUSDT",
@@ -426,13 +426,13 @@
         },
         "FFUSDT": {
             "ticker": "FFUSDT",
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
             "precio_inicio": 0.05288,
-            "precio_alerta": 0.04722,
+            "precio_alerta": 0.02624,
             "fecha_inicio": "07/12/2026",
-            "fecha_hora": "16/12/2026 13:19:28",
-            "score": 95
+            "fecha_hora": "29/12/2026 19:02:41",
+            "score": 84
         },
         "ATOMUSDT": {
             "ticker": "ATOMUSDT",
@@ -476,13 +476,13 @@
         },
         "ALGOUSDT": {
             "ticker": "ALGOUSDT",
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
             "precio_inicio": 0.096,
-            "precio_alerta": 0.111,
+            "precio_alerta": 0.1144,
             "fecha_inicio": "10/12/2026",
-            "fecha_hora": "28/12/2026 23:08:47",
-            "score": 95
+            "fecha_hora": "29/12/2026 19:02:40",
+            "score": 85
         },
         "WLDUSDT": {
             "ticker": "WLDUSDT",
