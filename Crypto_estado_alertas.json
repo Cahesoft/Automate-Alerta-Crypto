@@ -92,11 +92,11 @@
         "AAVEUSDT": {
             "precio_inicio": 122.46,
             "fecha_inicio": "15/09/2026",
-            "fecha_hora": "31/12/2026 12:25:16",
-            "score": 91,
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
-            "precio_alerta": 93.33
+            "fecha_hora": "31/12/2026 12:45:14",
+            "score": 86,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_alerta": 93.15
         },
         "UNIUSDT": {
             "precio_inicio": 6.348,
