@@ -1,5 +1,5 @@
 {
-    "ultima_alerta_enviada": "31/12/2026 12:23:42",
+    "ultima_alerta_enviada": "31/12/2026 16:25:23",
     "pools_alertados": {
         "48119ee8-2175-5f86-b142-87ad91f4909d": {
             "simbolo": "SOL-NEAR",
@@ -8,8 +8,8 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 219.6,
-            "tvl": 1223445.0
+            "apy": 161.5,
+            "tvl": 1198362.0
         },
         "6dc30ef3-d497-497c-91f3-b4ccb817a8b9": {
             "simbolo": "SOL-CBBTC",
@@ -18,8 +18,8 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 49.3,
-            "tvl": 3688776.0
+            "apy": 50.6,
+            "tvl": 3669946.0
         },
         "a5c85bc8-eb41-45c0-a520-d18d7529c0d8": {
             "simbolo": "SOL-USDC",
@@ -28,8 +28,8 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 81.1,
-            "tvl": 15411438.0
+            "apy": 81.9,
+            "tvl": 15410387.0
         },
         "b99bcdf5-1350-4269-981e-0e9b5cccb007": {
             "simbolo": "WETH-USDC",
@@ -62,5 +62,5 @@
             "tvl": 6903171.0
         }
     },
-    "ultima_actualizacion": "31/12/2026 16:20:22"
+    "ultima_actualizacion": "31/12/2026 16:25:23"
 }
