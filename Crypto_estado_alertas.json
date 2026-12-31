@@ -476,12 +476,12 @@
         },
         "ALGOUSDT": {
             "ticker": "ALGOUSDT",
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
             "precio_inicio": 0.096,
-            "precio_alerta": 0.1223,
+            "precio_alerta": 0.1205,
             "fecha_inicio": "10/12/2026",
-            "fecha_hora": "30/12/2026 22:01:08",
+            "fecha_hora": "30/12/2026 22:11:07",
             "score": 93
         },
         "WLDUSDT": {
@@ -636,13 +636,13 @@
         },
         "CETUSUSDT": {
             "ticker": "CETUSUSDT",
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
             "precio_inicio": 0.01513,
-            "precio_alerta": 0.01398,
+            "precio_alerta": 0.01428,
             "fecha_inicio": "29/12/2026",
-            "fecha_hora": "30/12/2026 14:22:16",
-            "score": 82
+            "fecha_hora": "30/12/2026 22:11:08",
+            "score": 92
         },
         "YBUSDT": {
             "ticker": "YBUSDT",
