@@ -92,11 +92,11 @@
         "AAVEUSDT": {
             "precio_inicio": 122.46,
             "fecha_inicio": "15/09/2026",
-            "fecha_hora": "31/12/2026 14:55:01",
-            "score": 91,
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
-            "precio_alerta": 93.85
+            "fecha_hora": "31/12/2026 17:13:51",
+            "score": 81,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_alerta": 94.96
         },
         "UNIUSDT": {
             "precio_inicio": 6.348,
@@ -186,13 +186,13 @@
         },
         "FETUSDT": {
             "ticker": "FETUSDT",
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
             "precio_inicio": 0.1206,
-            "precio_alerta": 0.0708,
+            "precio_alerta": 0.0709,
             "fecha_inicio": "03/12/2026",
-            "fecha_hora": "31/12/2026 12:20:15",
-            "score": 89
+            "fecha_hora": "31/12/2026 17:13:52",
+            "score": 79
         },
         "HYPEUSDT": {
             "ticker": "HYPEUSDT",
@@ -663,6 +663,16 @@
             "fecha_inicio": "30/12/2026",
             "fecha_hora": "30/12/2026 04:54:32",
             "score": 90
+        },
+        "COWUSDT": {
+            "ticker": "COWUSDT",
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_inicio": 0.1364,
+            "precio_alerta": 0.1364,
+            "fecha_inicio": "31/12/2026",
+            "fecha_hora": "31/12/2026 17:13:53",
+            "score": 79
         }
     },
     "portafolio_ventas": {}
