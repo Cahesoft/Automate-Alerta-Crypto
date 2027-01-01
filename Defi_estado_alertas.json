@@ -1,5 +1,5 @@
 {
-    "ultima_alerta_enviada": "01/01/2027 02:24:19",
+    "ultima_alerta_enviada": "01/01/2027 03:45:12",
     "pools_alertados": {
         "48119ee8-2175-5f86-b142-87ad91f4909d": {
             "simbolo": "SOL-NEAR",
@@ -8,8 +8,8 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 84.6,
-            "tvl": 1218623.0
+            "apy": 118.3,
+            "tvl": 1242033.0
         },
         "a5c85bc8-eb41-45c0-a520-d18d7529c0d8": {
             "simbolo": "SOL-USDC",
@@ -18,8 +18,8 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 60.7,
-            "tvl": 15556215.0
+            "apy": 60.4,
+            "tvl": 15611531.0
         },
         "4d901951-dd0f-5a6c-b32f-e16b8cfe9e7c": {
             "simbolo": "SOL-USDC",
@@ -28,8 +28,8 @@
             "accion": "🔮 DEFI INFINITO",
             "tier": "INFINITO",
             "nivel": 3,
-            "apy": 79.5,
-            "tvl": 2248259.0
+            "apy": 78.1,
+            "tvl": 2257051.0
         },
         "b99bcdf5-1350-4269-981e-0e9b5cccb007": {
             "simbolo": "WETH-USDC",
@@ -38,8 +38,8 @@
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 34.1,
-            "tvl": 73381157.0
+            "apy": 34.8,
+            "tvl": 73654694.0
         },
         "5f229682-5d41-4330-9b50-9bf2d2f1af79": {
             "simbolo": "USDC-CBBTC",
@@ -48,8 +48,8 @@
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 20.1,
-            "tvl": 1537951.0
+            "apy": 19.6,
+            "tvl": 1542289.0
         },
         "3e9da80c-274d-4f55-8421-7439d4ef429d": {
             "simbolo": "WETH-ARB",
@@ -58,9 +58,9 @@
             "accion": "💎 DEFI EXPONENCIAL",
             "tier": "EXPONENCIAL",
             "nivel": 2,
-            "apy": 18.6,
-            "tvl": 1097966.0
+            "apy": 18.2,
+            "tvl": 1106854.0
         }
     },
-    "ultima_actualizacion": "01/01/2027 03:44:58"
+    "ultima_actualizacion": "01/01/2027 03:45:12"
 }
