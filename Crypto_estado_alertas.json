@@ -56,11 +56,11 @@
         "ADAUSDT": {
             "precio_inicio": 0.2114,
             "fecha_inicio": "14/09/2026",
-            "fecha_hora": "01/01/2027 10:26:56",
-            "score": 96,
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
-            "precio_alerta": 0.1295
+            "fecha_hora": "01/01/2027 10:36:55",
+            "score": 86,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_alerta": 0.1298
         },
         "AVAXUSDT": {
             "precio_inicio": 7.596,
@@ -196,13 +196,13 @@
         },
         "HYPEUSDT": {
             "ticker": "HYPEUSDT",
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
             "precio_inicio": 65.43,
-            "precio_alerta": 71.72,
+            "precio_alerta": 72.24,
             "fecha_inicio": "03/12/2026",
-            "fecha_hora": "01/01/2027 05:58:43",
-            "score": 91
+            "fecha_hora": "01/01/2027 10:36:56",
+            "score": 81
         },
         "JSTUSDT": {
             "ticker": "JSTUSDT",
