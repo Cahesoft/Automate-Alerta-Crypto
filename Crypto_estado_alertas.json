@@ -396,13 +396,13 @@
         },
         "ENAUSDT": {
             "ticker": "ENAUSDT",
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
             "precio_inicio": 0.0853,
-            "precio_alerta": 0.1314,
+            "precio_alerta": 0.1301,
             "fecha_inicio": "05/12/2026",
-            "fecha_hora": "31/12/2026 08:13:17",
-            "score": 96
+            "fecha_hora": "01/01/2027 13:16:18",
+            "score": 76
         },
         "COMPUSDT": {
             "ticker": "COMPUSDT",
