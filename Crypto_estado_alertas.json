@@ -83,19 +83,19 @@
         "ARBUSDT": {
             "precio_inicio": 0.1492,
             "fecha_inicio": "15/09/2026",
-            "fecha_hora": "20/12/2026 19:37:20",
-            "score": 84,
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
-            "precio_alerta": 0.1097
+            "fecha_hora": "31/12/2026 19:01:20",
+            "score": 90,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
+            "precio_alerta": 0.0947
         },
         "AAVEUSDT": {
             "precio_inicio": 122.46,
             "fecha_inicio": "15/09/2026",
-            "fecha_hora": "31/12/2026 18:21:17",
-            "score": 81,
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
+            "fecha_hora": "31/12/2026 19:01:17",
+            "score": 98,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
             "precio_alerta": 94.7
         },
         "UNIUSDT": {
@@ -166,13 +166,13 @@
         },
         "NEARUSDT": {
             "ticker": "NEARUSDT",
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
             "precio_inicio": 3.317,
-            "precio_alerta": 2.514,
+            "precio_alerta": 2.504,
             "fecha_inicio": "03/12/2026",
-            "fecha_hora": "30/12/2026 14:47:14",
-            "score": 84
+            "fecha_hora": "31/12/2026 19:01:18",
+            "score": 94
         },
         "CRVUSDT": {
             "ticker": "CRVUSDT",
@@ -196,13 +196,13 @@
         },
         "HYPEUSDT": {
             "ticker": "HYPEUSDT",
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
             "precio_inicio": 65.43,
-            "precio_alerta": 70.69,
+            "precio_alerta": 70.08,
             "fecha_inicio": "03/12/2026",
-            "fecha_hora": "31/12/2026 10:47:53",
-            "score": 83
+            "fecha_hora": "31/12/2026 19:01:18",
+            "score": 93
         },
         "JSTUSDT": {
             "ticker": "JSTUSDT",
@@ -476,13 +476,13 @@
         },
         "ALGOUSDT": {
             "ticker": "ALGOUSDT",
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
             "precio_inicio": 0.096,
-            "precio_alerta": 0.1138,
+            "precio_alerta": 0.112,
             "fecha_inicio": "10/12/2026",
-            "fecha_hora": "31/12/2026 09:45:37",
-            "score": 85
+            "fecha_hora": "31/12/2026 19:01:19",
+            "score": 93
         },
         "WLDUSDT": {
             "ticker": "WLDUSDT",
