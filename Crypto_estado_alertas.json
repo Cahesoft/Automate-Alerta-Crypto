@@ -566,13 +566,13 @@
         },
         "LINKUSDT": {
             "ticker": "LINKUSDT",
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
             "precio_inicio": 6.942,
-            "precio_alerta": 7.577,
+            "precio_alerta": 7.174,
             "fecha_inicio": "16/12/2026",
-            "fecha_hora": "01/01/2027 06:14:47",
-            "score": 88
+            "fecha_hora": "01/01/2027 21:54:56",
+            "score": 81
         },
         "SKYUSDT": {
             "ticker": "SKYUSDT",
