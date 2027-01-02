@@ -5,7 +5,7 @@
   "intervalo_segundos": 3,
   "pulso_vida_segundos": 60,
   "pulso_editar_mensaje": true,
-  "live_message_id": 2863,
+  "live_message_id": 2864,
   "posiciones": [
     {
       "symbol": "PENDLEUSDT",
@@ -16,7 +16,7 @@
       "stop_loss_price": 0.876,
       "effective_sl_reference": 0.876,
       "upper_target_price": 0,
-      "current_price": 0.938,
+      "current_price": 0.937,
       "breakeven_price": 1.1442,
       "highest_price_seen": 1.03,
       "trailing_stop_active": false,
@@ -28,5 +28,5 @@
     }
   ],
   "fuente_precio": "Binance Vision",
-  "ultimo_latido_utc": "2027-01-02T02:49:39Z"
+  "ultimo_latido_utc": "2027-01-02T02:49:49Z"
 }
