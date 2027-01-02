@@ -5,7 +5,7 @@
   "intervalo_segundos": 3,
   "pulso_vida_segundos": 60,
   "pulso_editar_mensaje": true,
-  "live_message_id": 2853,
+  "live_message_id": 2855,
   "posiciones": [
     {
       "symbol": "PENDLEUSDT",
@@ -28,5 +28,5 @@
     }
   ],
   "fuente_precio": "Binance Vision",
-  "ultimo_latido_utc": "2027-01-02T00:18:56Z"
+  "ultimo_latido_utc": "2027-01-02T00:19:09Z"
 }
