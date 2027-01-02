@@ -83,11 +83,11 @@
         "ARBUSDT": {
             "precio_inicio": 0.1492,
             "fecha_inicio": "15/09/2026",
-            "fecha_hora": "31/12/2026 19:01:20",
-            "score": 90,
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
-            "precio_alerta": 0.0947
+            "fecha_hora": "02/01/2027 05:26:25",
+            "score": 78,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_alerta": 0.0877
         },
         "AAVEUSDT": {
             "precio_inicio": 122.46,
@@ -226,13 +226,13 @@
         },
         "TRXUSDT": {
             "ticker": "TRXUSDT",
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
             "precio_inicio": 0.2823,
-            "precio_alerta": 0.2824,
+            "precio_alerta": 0.2834,
             "fecha_inicio": "03/12/2026",
-            "fecha_hora": "02/01/2027 04:55:22",
-            "score": 75
+            "fecha_hora": "02/01/2027 05:26:24",
+            "score": 90
         },
         "ONDOUSDT": {
             "ticker": "ONDOUSDT",
